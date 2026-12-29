@@ -1,0 +1,2567 @@
+[
+ {
+  "id": "b1",
+  "ordine": 1,
+  "titolo": "Blocco 1 · AKI e perché la CKRT",
+  "target": "2026-12-11",
+  "cards": [
+   {
+    "id": "b1-01",
+    "q": "Quali quattro funzioni del rene deve sostituire la CKRT?",
+    "a": "Acqua e sodio (volume) · potassio · acido-base · scorie azotate e tossine uremiche.",
+    "k": "c",
+    "p": "EPO, vitamina D e gli altri ormoni non sono il bersaglio della CKRT.",
+    "src": "Guida 1.2"
+   },
+   {
+    "id": "b1-02",
+    "q": "Bozza KDIGO 2026: quali sono i quattro criteri funzionali di AKI?",
+    "a": "• creatinina +≥ 0,3 mg/dL (≈ 27 µmol/L) entro 48 h\n• creatinina ≥ 1,5 × basale entro 7 giorni\n• cistatina C ≥ 1,5 × basale entro 7 giorni\n• diuresi < 0,5 mL/kg/h (peso ideale) per ≥ 6 h",
+    "k": "n",
+    "p": "La cistatina C è la novità: utile quando la creatinina è poco affidabile (poca massa muscolare, epatopatia, malattia critica).",
+    "v": true,
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-03",
+    "q": "Quale criterio strutturale di AKI introduce la bozza KDIGO 2026?",
+    "a": "L'aumento di un biomarcatore di danno renale validato (esempio: TIMP-2 × IGFBP7). Riconosce il danno anche senza calo di funzione.",
+    "k": "c",
+    "p": "C0 U0 B1 = AKI «subclinica».",
+    "v": true,
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-04",
+    "q": "Su quali tre assi si stadia l'AKI nella bozza 2026, e come si scrive?",
+    "a": "C (creatinina), U (diuresi), B (biomarcatore). Un codice per asse, per esempio C1 U1 B0.",
+    "k": "c",
+    "p": "È un practice point (1.2.1), non una raccomandazione graduata.",
+    "v": true,
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-05",
+    "q": "Che cosa definisce lo stadio C3?",
+    "a": "Creatinina ≥ 3 × basale, oppure ≥ 4,0 mg/dL (≈ 354 µmol/L), oppure inizio della terapia sostitutiva.",
+    "k": "n",
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-06",
+    "q": "Stadi U1, U2 e U3?",
+    "a": "U1: < 0,5 mL/kg/h per 6-12 h\nU2: < 0,5 mL/kg/h per > 12 h\nU3: < 0,3 mL/kg/h per > 24 h, oppure anuria > 12 h",
+    "k": "n",
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-07",
+    "q": "Perché una creatinina «normale» non esclude un'AKI grave nel paziente critico?",
+    "a": "Sale in ritardo rispetto al danno, è diluita dai fluidi ed è ridotta dalla perdita di massa muscolare.",
+    "k": "c",
+    "p": "Contano la tendenza e il quadro clinico: per questo la bozza aggiunge cistatina C e biomarcatori.",
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-08",
+    "q": "AKI transitoria o persistente: dove passa il confine?",
+    "a": "Transitoria: alterazione che dura ≤ 48 h. Persistente: > 48 h.",
+    "k": "n",
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-09",
+    "q": "Bozza 2026: quando la risoluzione dell'AKI è completa e quando parziale?",
+    "a": "Completa: creatinina (o cistatina C) < 1,2 × basale entro 7 giorni. Parziale: tra 1,2 e < 1,5 ×.",
+    "k": "n",
+    "v": true,
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-10",
+    "q": "Che cos'è l'AKD?",
+    "a": "Acute kidney disease: alterazione funzionale o strutturale che dura fino a 3 mesi. Fa da ponte tra AKI e CKD.",
+    "k": "c",
+    "src": "Guida 1.3"
+   },
+   {
+    "id": "b1-11",
+    "q": "Le tre grandi cause di AKI e la forma tipica in terapia intensiva?",
+    "a": "Prerenale, intrinseca, postrenale. In terapia intensiva la forma intrinseca tipica è la necrosi tubulare acuta (ischemica, settica, tossica), spesso con cause sovrapposte.",
+    "k": "c",
+    "src": "Guida 1.4"
+   },
+   {
+    "id": "b1-12",
+    "q": "Quali quattro problemi deve risolvere la CKRT?",
+    "a": "Sovraccarico di liquidi · iperkaliemia · acidosi metabolica · uremia.",
+    "k": "c",
+    "p": "AEIOU aggiunge le intossicazioni.",
+    "src": "Guida 1.5"
+   },
+   {
+    "id": "b1-13",
+    "q": "Iperkaliemia: perché il calcio EV non abbassa il potassio? Che cosa fa?",
+    "a": "Stabilizza la membrana del miocardio, cioè protegge il cuore, ma non sposta né elimina il potassio.",
+    "k": "c",
+    "p": "Insulina con glucosio e β2-agonisti lo spostano nelle cellule (terapie ponte).",
+    "src": "Guida 1.5"
+   },
+   {
+    "id": "b1-14",
+    "q": "Quali terapie eliminano davvero il potassio dal corpo?",
+    "a": "Diuresi (diuretici), dialisi, leganti intestinali (per esempio il ciclosilicato di sodio e zirconio, SZC).",
+    "k": "c",
+    "p": "SZC agisce in circa 1 h e normalizza in 24-48 h: non è per l'urgenza estrema.",
+    "src": "Guida 1.5 (corretta: SZC = ciclosilicato, non ciclodestrina)"
+   },
+   {
+    "id": "b1-15",
+    "q": "Anion gap: formula e significato pratico?",
+    "a": "AG = Na − (Cl + HCO₃⁻). Alto = acidi «non misurati»: lattato, chetoni, tossici, citrato in accumulo.",
+    "k": "n",
+    "src": "Guida 1.5"
+   },
+   {
+    "id": "b1-16",
+    "q": "Urea molto alta senza sintomi: è un'indicazione alla dialisi?",
+    "a": "No, da sola no. L'uremia è un'indicazione quando dà encefalopatia, pericardite o sanguinamento.",
+    "k": "c",
+    "src": "Guida 1.5"
+   },
+   {
+    "id": "b1-17",
+    "q": "Paziente di 80 kg, 2 L di UF netta: quanti mL/kg/h in HD di 4 h e in CKRT su 24 h?",
+    "a": "HD: 2000 / 80 / 4 = 6,25 mL/kg/h\nCKRT: 2000 / 80 / 24 ≈ 1 mL/kg/h",
+    "k": "x",
+    "p": "Con un ritmo lento il refilling tiene il passo: meno ipotensione.",
+    "src": "Guida 1.6"
+   },
+   {
+    "id": "b1-18",
+    "q": "Che cos'è il refilling vascolare e che rapporto ha con l'ipotensione?",
+    "a": "È il passaggio di liquido dall'interstizio al sangue durante la rimozione. Se l'UF supera il refilling, il volume ematico cala e compare l'ipotensione.",
+    "k": "c",
+    "p": "L'ipotensione intradialitica è associata in modo indipendente alla mortalità (PPT).",
+    "src": "Guida 1.6"
+   },
+   {
+    "id": "b1-19",
+    "q": "Che prezzo si paga per la CKRT rispetto all'HD intermittente?",
+    "a": "Accesso vascolare, circuito e anticoagulazione per giorni; meno efficiente nel breve periodo (per esempio in un'intossicazione acuta).",
+    "k": "c",
+    "p": "È il filo del corso: clearance rapida contro stabilità.",
+    "src": "Guida 1.6"
+   },
+   {
+    "id": "b1-20",
+    "q": "CKRT e CRRT: che cosa significano?",
+    "a": "Continuous kidney replacement therapy (CRRT è il nome più vecchio, renal). Terapia sostitutiva renale lenta e continua nel paziente critico.",
+    "k": "c",
+    "src": "Guida 1.1"
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "ordine": 2,
+  "titolo": "Blocco 3 · Indicazioni e timing",
+  "target": "2026-12-18",
+  "cards": [
+   {
+    "id": "b3-01",
+    "q": "Che cosa significa AEIOU?",
+    "a": "Acidosi · Elettroliti (iperkaliemia) · Intossicazioni · Overload di liquidi · Uremia sintomatica.",
+    "k": "c",
+    "src": "Guida 3.3"
+   },
+   {
+    "id": "b3-02",
+    "q": "Qual è la parola decisiva per un'indicazione urgente?",
+    "a": "«Refrattario»: la complicanza persiste nonostante una terapia medica adeguata.",
+    "k": "c",
+    "src": "Guida 3.3"
+   },
+   {
+    "id": "b3-03",
+    "q": "Quali soglie di emergenza usava IDEAL-ICU per potassio e pH?",
+    "a": "K > 6,5 mmol/L e pH < 7,15.",
+    "k": "n",
+    "p": "Non sono assolute (una revisione AJKD indica pH < 7,2): contano la traiettoria e la risposta alla terapia.",
+    "src": "Guida 3.3"
+   },
+   {
+    "id": "b3-04",
+    "q": "Per quale indicazione urgente non esiste una terapia ponte?",
+    "a": "L'uremia sintomatica (encefalopatia, pericardite, sanguinamento): la terapia è la dialisi stessa.",
+    "k": "c",
+    "src": "Guida 3.3"
+   },
+   {
+    "id": "b3-05",
+    "q": "Bozza KDIGO 2026, Rec 5.1.1: che cosa raccomanda sul timing nell'adulto?",
+    "a": "Una strategia di inizio differito rispetto all'inizio precoce (pre-emptivo). Grado 1C.",
+    "k": "e",
+    "p": "1 = raccomandazione forte; C = certezza delle evidenze bassa.",
+    "src": "Guida 3.5"
+   },
+   {
+    "id": "b3-06",
+    "q": "ELAIN: risultato e perché non ha cambiato la pratica?",
+    "a": "Beneficio di mortalità con l'inizio precoce, ma 231 pazienti, un solo centro, terapia intensiva chirurgica: non confermato dai trial successivi.",
+    "k": "e",
+    "src": "Guida 3.4"
+   },
+   {
+    "id": "b3-07",
+    "q": "AKIKI: risultato principale?",
+    "a": "Nessuna differenza di mortalità tra inizio precoce e ritardato; circa metà del gruppo ritardato non ha mai avuto bisogno di dialisi.",
+    "k": "e",
+    "v": true,
+    "src": "Guida 3.4"
+   },
+   {
+    "id": "b3-08",
+    "q": "IDEAL-ICU: popolazione e risultato?",
+    "a": "Shock settico con AKI grave. Inizio entro 12 h contro 48 h: nessuna differenza di mortalità a 90 giorni, trial fermato per futilità.",
+    "k": "e",
+    "src": "Guida 3.4"
+   },
+   {
+    "id": "b3-09",
+    "q": "STARRT-AKI: risultato?",
+    "a": "2927 pazienti, inizio accelerato contro standard: nessuna differenza di mortalità a 90 giorni; più dialisi (ed eventi avversi) nel gruppo accelerato.",
+    "k": "e",
+    "v": true,
+    "src": "Guida 3.4"
+   },
+   {
+    "id": "b3-10",
+    "q": "Che cosa aggiunge AKIKI 2?",
+    "a": "In AKI grave già in strategia differita, ritardare ancora non dà benefici e mostra segnali di danno.",
+    "k": "e",
+    "p": "Differita non significa tardissimo: sorvegliare e iniziare ai primi segni di complicanza refrattaria.",
+    "src": "Guida 3.4"
+   },
+   {
+    "id": "b3-11",
+    "q": "Prima della CKRT: che cosa provi per sovraccarico, acidosi isolata e iperkaliemia?",
+    "a": "Sovraccarico: diuretici. Acidosi isolata: bicarbonato EV. Iperkaliemia: calcio, insulina con glucosio, β2-agonisti, diuretici, leganti.",
+    "k": "c",
+    "src": "Guida 3.6"
+   },
+   {
+    "id": "b3-12",
+    "q": "Le quattro domande per decidere se iniziare?",
+    "a": "1) C'è un'indicazione urgente refrattaria?\n2) Qual è la traiettoria (diuresi, creatinina, bilancio, potassio)?\n3) Ho fatto tutto il possibile prima?\n4) Il paziente la vuole (obiettivi di cura)?",
+    "k": "c",
+    "src": "Guida 3.7"
+   },
+   {
+    "id": "b3-13",
+    "q": "Bozza 2026: che cosa fare quando la dialisi è probabile ma non urgente?",
+    "a": "Pianificare prima: accesso e trasferimento pronti prima che diventi urgente (PP 5.1.2), con decisione condivisa (PP 5.1.1).",
+    "k": "c",
+    "v": true,
+    "src": "Guida 3.5"
+   },
+   {
+    "id": "b3-14",
+    "q": "Quale test aiuta a prevedere la progressione a stadio 3 o alla dialisi?",
+    "a": "Il furosemide stress test (Rec 2.3.1 della bozza).",
+    "k": "c",
+    "v": true,
+    "src": "Guida 3.6"
+   },
+   {
+    "id": "b3-15",
+    "q": "Shock settico, oliguria da 36 h, C3, K 5,8, pH 7,28, bilancio +6 L con SpO₂ stabile. Inizi?",
+    "a": "No: nessuna complicanza refrattaria. Strategia differita ma sorvegliata: emodinamica, diuretico se sovraccarico, K e pH ogni poche ore, soglie di inizio decise in anticipo, accesso pronto.",
+    "k": "s",
+    "src": "Guida 3.8"
+   },
+   {
+    "id": "b3-16",
+    "q": "Anurico, K 7,1 con QRS largo che risale dopo calcio, insulina con glucosio, β2-agonisti e bicarbonato. Inizi?",
+    "a": "Sì: iperkaliemia refrattaria con effetti sul cuore. CKRT o HD secondo la stabilità emodinamica.",
+    "k": "s",
+    "src": "Guida 3.8"
+   },
+   {
+    "id": "b3-17",
+    "q": "Quali indicazioni aggiunge la bozza 2026 oltre ad AEIOU?",
+    "a": "Iperammoniemia con encefalopatia epatica di grado ≥ 2; prova limitata nel tempo quando l'uremia confonde la valutazione neurologica.",
+    "k": "c",
+    "v": true,
+    "src": "Guida 3.3"
+   }
+  ]
+ },
+ {
+  "id": "l1812",
+  "ordine": 2.5,
+  "titolo": "Lezione 18/12 · Dose, rebound, acidosi e perdite",
+  "target": "2026-12-30",
+  "cards": [
+   {
+    "id": "l1812-01",
+    "q": "Efficienza, intensità, frequenza, efficacia: che cosa misura ciascuna?",
+    "a": "Efficienza: clearance istantanea (mL/min). Intensità: clearance × tempo di trattamento. Frequenza: quante sedute. Efficacia: Kt/V, cioè clearance × tempo diviso il volume di distribuzione.",
+    "k": "c",
+    "p": "L'HD intermittente vince in efficienza; la CKRT, sempre accesa e ogni giorno, vince in intensità × frequenza.",
+    "src": "Lezione 18/12; nomenclatura NSI"
+   },
+   {
+    "id": "l1812-02",
+    "q": "Perché dopo un'HD intermittente l'urea (o un tossico) risale, e in CKRT quasi no?",
+    "a": "Rebound: l'organismo non è un compartimento unico; il soluto rientra in ritardo dai tessuti al plasma dopo la fine della seduta. In CKRT il trattamento non si ferma, quindi toglie anche ciò che rientra.",
+    "k": "c",
+    "p": "Nelle intossicazioni: dopo un'HD molto efficace, aspettati la risalita e ricontrolla i livelli.",
+    "src": "Lezione 18/12"
+   },
+   {
+    "id": "l1812-03",
+    "q": "CVVHDF: pre 500, post 500, dialisato 2000, calo peso 100 mL/h, paziente di 80 kg. Dose?",
+    "a": "Effluente = 500 + 500 + 2000 + 100 = 3100 mL/h. Dose = 3100 / 80 ≈ 39 mL/kg/h.",
+    "k": "x",
+    "p": "Questa è la dose prescritta. Con la pre-diluizione la dose efficace è un po' più bassa.",
+    "src": "Lezione 18/12 (esempio in aula; numeri da verificare sulla slide)"
+   },
+   {
+    "id": "l1812-04",
+    "q": "LIBERATE-D (2026): quali strategie ha confrontato?",
+    "a": "AKI che richiede dialisi, pazienti stabili: dialisi solo quando serve (urea alta, iperkaliemia, acidosi, sovraccarico) contro HD tre volte a settimana.",
+    "k": "e",
+    "p": "Messaggio della docente: non passare in automatico al ritmo trisettimanale del cronico.",
+    "src": "LIBERATE-D, JAMA 2026; lezione 18/12"
+   },
+   {
+    "id": "l1812-04b",
+    "q": "LIBERATE-D: che cosa ha dato la strategia «dialisi solo quando serve»?",
+    "a": "Più recupero renale alla dimissione, meno sedute (1,8 contro 3,1 a settimana), meno ipotensione. Mortalità senza differenze significative.",
+    "k": "n",
+    "src": "LIBERATE-D, JAMA 2026; lezione 18/12"
+   },
+   {
+    "id": "l1812-05",
+    "q": "Ronco 2000, ATN 2008, RENAL 2009: che cosa hanno detto sulla dose?",
+    "a": "Ronco (CVVH 20, 35, 45 mL/kg/h): sopravvivenza migliore da 35 in su. ATN (35 contro 20 in CVVHDF; HD più frequente): nessuna differenza di mortalità a 60 giorni. RENAL (40 contro 25): mortalità a 90 giorni sovrapponibile.",
+    "k": "c",
+    "p": "Da qui la dose standard di 20-25 mL/kg/h erogati. L'alto volume è abbandonato: la bozza KDIGO 2026 suggerisce di non usarlo.",
+    "src": "Lezione 18/12; Ronco, Lancet 2000; ATN, NEJM 2008; RENAL, NEJM 2009"
+   },
+   {
+    "id": "l1812-06",
+    "q": "Perché oggi si studiano dosi più basse (10-15 mL/kg/h)?",
+    "a": "Una dose alta non dà beneficio e toglie antibiotici. Dati preclinici: un'azotemia controllata potrebbe favorire il recupero e ridurre la fibrosi. Trial in corso: KETZEREI (Münster) e WISDOM (Canada), 10-15 contro 25-30 mL/kg/h.",
+    "k": "n",
+    "p": "Evidenza clinica ancora debole: dati osservazionali giapponesi e una metanalisi a bassa robustezza.",
+    "src": "Lezione 18/12; protocollo KETZEREI, BMJ Open 2025; WISDOM, Università di Alberta"
+   },
+   {
+    "id": "l1812-07",
+    "q": "Approccio pratico alla dose in CKRT (lezione del 18/12)?",
+    "a": "Prescrivi 25-30 mL/kg/h per erogarne 20-25. Rivaluta ogni 24-72 ore su azotemia, pH ed elettroliti. Nel paziente stabile valuta un mantenimento più basso, non all'inizio in un paziente ipercatabolico. Intossicazioni: 40-50 nelle prime 24 ore; iperkaliemia: 35-40, poi scendi.",
+    "k": "c",
+    "p": "L'errore classico: lasciare 40-45 mL/kg/h per giorni senza ripensarci.",
+    "src": "Lezione 18/12 (pratica della docente)"
+   },
+   {
+    "id": "l1812-08",
+    "q": "Acidosi lattica: quando aumentare la dose serve, e quando è cosmetico?",
+    "a": "Tipo B da metformina: serve, perché la CKRT toglie il farmaco. Tipo A da shock o epatopatia: la clearance del lattato in CKRT è molto più bassa di quella dell'organismo; alzare la dose porta bicarbonato ma non corregge la causa, e toglie antibiotici.",
+    "k": "c",
+    "p": "La terapia dell'acidosi lattica di tipo A è correggere la causa.",
+    "src": "Lezione 18/12"
+   },
+   {
+    "id": "l1812-09",
+    "q": "BPCO con acidosi respiratoria cronica e bicarbonato 36 mmol/L: che cosa succede quando inizi la CKRT?",
+    "a": "La CKRT porta il bicarbonato verso 25-27 mmol/L: toglie il compenso renale e l'acidemia peggiora. Non inseguirlo alzando la dose.",
+    "k": "c",
+    "p": "Spiegalo prima al rianimatore: il trattamento è fisiologico, non arriva ai 35 di un rene che compensa.",
+    "src": "Lezione 18/12"
+   },
+   {
+    "id": "l1812-10",
+    "q": "Quando parti in CKRT con una dose alta, e quando no?",
+    "a": "Subito alta se c'è un pericolo immediato: iperkaliemia con segni cardiaci (fino a circa 50 mL/kg/h) o un'intossicazione. Negli altri casi parti con la dose standard e la aumenti solo se non controlli azotemia, potassio o pH.",
+    "k": "c",
+    "p": "La dose alta ha un costo nascosto: più cambi sacca, e ogni cambio fatto in ritardo è un fermo macchina che abbassa la dose reale.",
+    "src": "Lezione 18/12, seconda parte"
+   },
+   {
+    "id": "l1812-12",
+    "q": "Acidosi lattica di tipo A gravissima, in CVVHDF con citrato a 18 mmol/L: che cosa avrebbe fatto la docente?",
+    "a": "Niente citrato: con l'ipoperfusione il rischio di accumulo è alto, e il PBP del citrato diluisce e toglie efficacia. CVVHD a circa 40 mL/kg/h tutta in diffusione, senza anticoagulazione, accettando filtri da 12-24 ore.",
+    "k": "n",
+    "p": "Opinione dell'esperta, non una raccomandazione di linea guida. Il controllo del sodio sarebbe stato probabilmente migliore.",
+    "src": "Lezione 18/12, seconda parte"
+   },
+   {
+    "id": "l1812-13",
+    "q": "PIRRT: come calcoli l'effluente orario in modo semplice? Paziente di 100 kg, obiettivo 20 mL/kg/h, trattamento di 10 ore.",
+    "a": "Effluente delle 24 ore = 20 × 100 × 24 = 48 L. Diviso le ore di trattamento: 48 / 10 = 4,8 L/h.",
+    "k": "x",
+    "p": "Passando dalla CKRT alla PIRRT quotidiana: parti dall'effluente che dava il controllo metabolico in CKRT e lo ricalcoli sulle ore. Le linee guida chiedono un Kt/V settimanale di 3,9.",
+    "src": "Lezione 18/12, seconda parte"
+   },
+   {
+    "id": "l1812-14",
+    "q": "Quali danni dà una dose troppo alta in CKRT?",
+    "a": "Ipofosfatemia (più frequente con la dose alta in RENAL e ATN), ipomagnesiemia, rimozione degli antibiotici, perdita di aminoacidi e micronutrienti (vitamina C, zinco, rame, folati).",
+    "k": "c",
+    "p": "L'ipofosfatemia in terapia intensiva si associa a più mortalità e più giorni di ventilazione: il fosfato va dosato.",
+    "src": "Lezione 18/12, seconda parte"
+   },
+   {
+    "id": "l1812-15",
+    "q": "Perché dopo un'HD il fosfato risale entro mezz'ora?",
+    "a": "Ha una cinetica bicompartimentale: è molto idratato e si comporta come una molecola più grande, quindi rientra lentamente dai tessuti al plasma. In HD il limite è il tempo.",
+    "k": "c",
+    "p": "In CKRT il rientro continuo fa scendere il fosfato giorno dopo giorno: servono sacche con fosfato.",
+    "src": "Lezione 18/12, seconda parte"
+   },
+   {
+    "id": "l1812-16",
+    "q": "Proteine nell'AKI: quante, con e senza terapia sostitutiva?",
+    "a": "Senza terapia sostitutiva 0,8-1,0 g/kg/die; con la terapia sostitutiva fino a 1,5 g/kg/die (dati della lezione). Alcune revisioni propongono almeno 1,5 più 0,2 g/kg/die per compensare le perdite nel filtro.",
+    "k": "c",
+    "p": "In CKRT si perdono circa 14-22 g di aminoacidi al giorno.",
+    "src": "Lezione 18/12; revisioni 2015 e 2025 sulla nutrizione in CKRT"
+   },
+   {
+    "id": "l1812-17",
+    "q": "Paziente cachettico in CKRT che dura da settimane: come limiti le perdite?",
+    "a": "Riduci la dose quando il fabbisogno metabolico scende; preferisci la diffusione alla convezione, che porta via più micronutrienti; il citrato dà calorie, perché si metabolizza nel ciclo di Krebs.",
+    "k": "c",
+    "p": "Con il solo citrato a bassa concentrazione, un'idea è fare il trattamento per 12 ore invece che 24.",
+    "src": "Lezione 18/12, seconda parte"
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "ordine": 3,
+  "titolo": "Blocco 2 · Principi fisici",
+  "target": "2026-12-19",
+  "cards": [
+   {
+    "id": "b2-01",
+    "q": "Diffusione: forza motrice e soluti preferiti?",
+    "a": "Gradiente di concentrazione. Soluti piccoli (urea, creatinina, potassio). Serve un dialisato.",
+    "k": "c",
+    "p": "La velocità è proporzionale a 1/√PM: più grande la molecola, più lenta.",
+    "src": "Guida 2.2"
+   },
+   {
+    "id": "b2-02",
+    "q": "Convezione: forza motrice e soluti preferiti?",
+    "a": "Gradiente di pressione: l'acqua attraversa la membrana e trascina i soluti. Funziona anche per le molecole medie. Serve un liquido di sostituzione.",
+    "k": "c",
+    "src": "Guida 2.2"
+   },
+   {
+    "id": "b2-03",
+    "q": "Qual è il terzo meccanismo di rimozione, oltre a diffusione e convezione?",
+    "a": "L'adsorbimento: molecole che aderiscono alla membrana o a una cartuccia. È la base dell'emoadsorbimento.",
+    "k": "c",
+    "src": "Guida 2.2"
+   },
+   {
+    "id": "b2-04",
+    "q": "Che cos'è il Kuf?",
+    "a": "Il coefficiente di permeabilità idraulica: mL/h di UF per ogni mmHg di TMP (UF = Kuf × TMP).",
+    "k": "c",
+    "src": "Guida 2.3"
+   },
+   {
+    "id": "b2-05",
+    "q": "Che cos'è il plateau dell'ultrafiltrazione?",
+    "a": "Oltre una certa TMP, più pressione non dà più UF (strato proteico, emoconcentrazione).",
+    "k": "c",
+    "src": "Guida 2.3"
+   },
+   {
+    "id": "b2-06",
+    "q": "UF totale e UF netta: che differenza c'è?",
+    "a": "UF totale: tutta l'acqua che attraversa la membrana. UF netta: quella tolta davvero al paziente (la sostituzione ne rimette in circolo una parte).",
+    "k": "c",
+    "src": "Guida 2.3"
+   },
+   {
+    "id": "b2-07",
+    "q": "Formula dell'effluente?",
+    "a": "Q effluente = Q dialisato + Q sostituzione (pre + post) + Q UF netta.",
+    "k": "n",
+    "src": "Guida 2.3 e 5.6"
+   },
+   {
+    "id": "b2-08",
+    "q": "Coefficiente di sieving: definizione e valori?",
+    "a": "S = concentrazione nell'ultrafiltrato / concentrazione nel plasma. S = 1: passa liberamente (urea, creatinina ≈ 1). S = 0: non passa.",
+    "k": "c",
+    "src": "Guida 2.4"
+   },
+   {
+    "id": "b2-09",
+    "q": "MWRO e MWCO?",
+    "a": "MWRO: peso molecolare dove inizia la ritenzione (S = 0,9). MWCO: peso di taglio (S = 0,1).",
+    "k": "n",
+    "src": "Guida 2.4"
+   },
+   {
+    "id": "b2-10",
+    "q": "Perché in CKRT la dose si esprime in mL/kg/h di effluente?",
+    "a": "Per i soluti piccoli (S ≈ 1) l'effluente esce quasi saturo: la clearance è circa uguale al flusso di effluente.",
+    "k": "c",
+    "src": "Guida 2.4"
+   },
+   {
+    "id": "b2-11",
+    "q": "Frazione di estrazione e clearance: che relazione c'è?",
+    "a": "E = (C ingresso − C uscita) / C ingresso. Clearance = flusso × E.",
+    "k": "n",
+    "src": "Guida 2.4"
+   },
+   {
+    "id": "b2-12",
+    "q": "Perché in CVVHDF diffusione e convezione non si sommano?",
+    "a": "La diffusione abbassa la concentrazione lungo il filtro (meno soluto da trascinare); l'UF concentra il sangue e deposita proteine sulla membrana (più resistenza).",
+    "k": "c",
+    "src": "Guida 2.5"
+   },
+   {
+    "id": "b2-13",
+    "q": "Frazione di filtrazione: formula e limite di riferimento?",
+    "a": "FF = Q UF / Q plasma (con pre-diluizione o PBP, anche al denominatore). Zona sicura sotto il 30%; senza anticoagulazione meglio sotto il 20%. Oltre: emoconcentrazione e coagulazione del filtro.",
+    "k": "n",
+    "p": "Il PPT riportava 20-25% per l'emodiafiltrazione cronica. Le soglie non sono universali: contano anche ematocrito e proteine.",
+    "src": "Slide del 12/12; appunti dell'11/12; Guida 2.6"
+   },
+   {
+    "id": "b2-14",
+    "q": "Qb 150 mL/min, ematocrito 30%: flusso di plasma in mL/h e UF massima con FF 25%?",
+    "a": "150 × 0,70 = 105 mL/min = 6300 mL/h\nUF massima = 6300 × 0,25 = 1575 mL/h",
+    "k": "x",
+    "src": "Guida 2.6"
+   },
+   {
+    "id": "b2-15",
+    "q": "Qb 200 mL/min, ematocrito 30%: flusso di plasma in mL/h e UF massima con FF 25%?",
+    "a": "200 × 0,70 = 140 mL/min = 8400 mL/h\nUF massima = 8400 × 0,25 = 2100 mL/h",
+    "k": "x",
+    "src": "Guida 2.12"
+   },
+   {
+    "id": "b2-16",
+    "q": "Pre-diluizione: effetto sulla coagulazione e sull'efficienza?",
+    "a": "Sangue diluito prima del filtro: meno emoconcentrazione e meno coagulazione, ma meno efficienza (i soluti arrivano già diluiti).",
+    "k": "c",
+    "src": "Guida 2.7"
+   },
+   {
+    "id": "b2-17",
+    "q": "Post-diluizione: effetto?",
+    "a": "Massima efficienza per litro, ma sangue concentrato nel filtro: FF alta e più coagulazione. Richiede un Qb alto.",
+    "k": "c",
+    "src": "Guida 2.7"
+   },
+   {
+    "id": "b2-18",
+    "q": "Quanta pre-diluizione serve per eguagliare 100 mL/min di post-diluizione?",
+    "a": "Almeno il doppio: circa 200 mL/min (dato del PPT, emodiafiltrazione cronica).",
+    "k": "n",
+    "src": "Guida 2.7"
+   },
+   {
+    "id": "b2-19",
+    "q": "Con quali parametri si descrive una membrana?",
+    "a": "Kuf, coefficiente di sieving, MWRO e MWCO (più materiale, spessore, simmetria e biocompatibilità).",
+    "k": "c",
+    "src": "Guida 2.8"
+   },
+   {
+    "id": "b2-20",
+    "q": "CVVH, CVVHD, CVVHDF: meccanismo e liquidi?",
+    "a": "CVVH: convezione, sostituzione.\nCVVHD: diffusione, dialisato in controcorrente.\nCVVHDF: entrambe, dialisato + sostituzione.",
+    "k": "c",
+    "src": "Guida 2.9"
+   },
+   {
+    "id": "b2-21",
+    "q": "Che cosa significa «veno-venosa» (CVV)?",
+    "a": "Prelievo e ritorno da un catetere venoso a doppio lume, con pompa sangue (non più artero-venosa).",
+    "k": "c",
+    "src": "Guida 2.9"
+   }
+  ]
+ },
+ {
+  "id": "scala",
+  "ordine": 3.2,
+  "titolo": "Scala delle molecole",
+  "target": "2026-12-19",
+  "cards": [
+   {
+    "id": "scala-01",
+    "q": "Metti in ordine di peso, dal più leggero: albumina, β2-microglobulina, creatinina, mioglobina, vancomicina.",
+    "a": "Creatinina 113 Da · vancomicina 1,45 kDa · β2-microglobulina 11,8 kDa · mioglobina 17 kDa · albumina 66,5 kDa.",
+    "k": "c",
+    "p": "Sulla scala: una piccola, tre medie, una grande. Apri la pagina «Scala» e controlla dove stanno.",
+    "src": "Scala delle molecole (pagina Scala)"
+   },
+   {
+    "id": "scala-02",
+    "q": "Tossine piccole, medie e grandi: dove passano i confini?",
+    "a": "Piccole < 0,5 kDa · medie 0,5–58 kDa · grandi > 58 kDa, cioè dall'albumina in su. A parte le legate alle proteine: piccole, ma viaggiano con l'albumina.",
+    "k": "c",
+    "p": "Le medie si dividono in piccole-medie (0,5–15), medie-medie (15–25) e grandi-medie (25–58 kDa).",
+    "src": "Rosner et al., CJASN 2021"
+   },
+   {
+    "id": "scala-03",
+    "q": "L'indossil-solfato pesa 213 Da: perché né la diffusione né la convezione lo tolgono bene?",
+    "a": "È legato all'albumina: attraversa la membrana solo la piccola frazione libera. Per il filtro «pesa» come l'albumina.",
+    "k": "c",
+    "p": "Vale anche per il p-cresil-solfato e per i farmaci molto legati alle proteine.",
+    "src": "Scala delle molecole; Guida 2.1"
+   },
+   {
+    "id": "scala-04",
+    "q": "Catene leggere libere κ e λ: quanto pesano, e perché un filtro ad alto flusso standard toglie poco la λ?",
+    "a": "κ circa 22,5 kDa; λ circa 45 kDa, perché circola come dimero. 45 kDa è sopra il cut-off dei filtri ad alto flusso standard (15-30 kDa): servono membrane a cut-off medio o alto.",
+    "k": "n",
+    "p": "Il prezzo dell'alto cut-off è la perdita di albumina. Il beneficio clinico nella nefropatia da cilindri resta discusso.",
+    "src": "Kirsch 2017; Krieter 2022"
+   },
+   {
+    "id": "scala-05",
+    "q": "IgG (150 kDa) e IgM (circa 900 kDa): quale tecnica le toglie?",
+    "a": "Solo la plasmaferesi (TPE): toglie il plasma con tutto quello che contiene. Nessun filtro da dialisi arriva a quei pesi.",
+    "k": "c",
+    "src": "Scala delle molecole"
+   },
+   {
+    "id": "scala-06",
+    "q": "Citochine: quanto pesano, e quale fa eccezione?",
+    "a": "Quasi tutte fra 8 e 26 kDa (dalla IL-8 alla IL-6): simili fra loro. Il TNF-α circola come trimero di circa 51 kDa.",
+    "k": "c",
+    "d": "2027-02-06",
+    "p": "In CKRT i livelli nel plasma cambiano poco: la produzione supera la rimozione, e una parte si toglie per adsorbimento sulla membrana.",
+    "src": "Crit Care 2002; World J Surg 2001"
+   }
+  ]
+ },
+ {
+  "id": "n1211",
+  "cards": [
+   {
+    "a": "Come immagine sì: per i soluti piccoli l'ultrafiltrato ha la stessa concentrazione del plasma (S ≈ 1), mentre il liquido di sostituzione non contiene urea né creatinina. Ma l'acqua «pulita» non è vuota: ha sodio, potassio e bicarbonato a valori fisiologici. E quello che non rimetti è l'UF netta.",
+    "id": "n1211-01",
+    "k": "c",
+    "p": "Le molecole sopra il cut-off della membrana restano nel sangue: l'acqua sporca non le porta via.",
+    "q": "Convezione: la frase «tolgo acqua sporca e rimetto acqua pulita» è giusta?",
+    "src": "Dubbi 11/12; Guida 2.2-2.4"
+   },
+   {
+    "a": "No: trascina allo stesso modo molecole piccole e medie, finché passano la membrana (S vicino a 1). Il vantaggio sulla diffusione è sulle molecole medie, che diffondono lentamente.",
+    "id": "n1211-02",
+    "k": "c",
+    "q": "La convezione rimuove soprattutto le molecole grandi?",
+    "src": "Punti 11/12 (correzione); Guida 2.2"
+   },
+   {
+    "a": "Kuf: quanta acqua passa per ogni mmHg di TMP (convezione e UF).\nSieving (S): quanta parte di un soluto passa insieme all'acqua (quali molecole toglie la convezione).\nKoA: efficienza diffusiva del filtro per un soluto, di solito l'urea (clearance massima teorica con flussi infiniti).",
+    "id": "n1211-03",
+    "k": "c",
+    "p": "KoA = coefficiente di trasferimento di massa (Ko) × superficie (A), in mL/min.",
+    "q": "Kuf, coefficiente di sieving e KoA: che cosa misura ciascuno?",
+    "src": "Dubbi 11/12"
+   },
+   {
+    "a": "Il dialisato scorre molto più lento del sangue e si satura di soluti piccoli: la clearance è limitata dal flusso di dialisato (≈ effluente), non dall'efficienza della membrana. Il KoA pesa nell'HD intermittente, dove il dialisato scorre intorno ai 500 mL/min.",
+    "id": "n1211-04",
+    "k": "c",
+    "q": "Perché in CKRT il KoA del filtro conta poco?",
+    "src": "Dubbi 11/12; Guida 2.4"
+   },
+   {
+    "a": "Descrivono la finestra della membrana: sotto la MWRO le molecole passano quasi libere, sopra la MWCO quasi niente. Dicono quali molecole medie togli (β2-microglobulina, mioglobina, citochine) e quanta albumina (circa 66 kDa) rischi di perdere.",
+    "id": "n1211-05",
+    "k": "c",
+    "p": "La membrana ideale ha una curva ripida: MWRO alta e MWCO appena sotto l'albumina. Le membrane ad alto cut-off spostano la finestra in alto e perdono albumina.",
+    "q": "MWRO e MWCO: a che cosa servono nella pratica?",
+    "src": "Dubbi 11/12; Guida 2.4"
+   },
+   {
+    "a": "Q plasma = 180 × 0,65 × 60 = 7020 mL/h\nFF = (1500 + 100) / 7020 ≈ 23%: al limite, accettabile.",
+    "id": "n1211-06",
+    "k": "x",
+    "p": "Per ricordarla: la parte che attraversa la membrana, diviso il plasma che entra nel filtro. Con la pre-diluizione il pre sta sia sopra sia sotto la frazione.",
+    "q": "Qb 180 mL/min, ematocrito 35%, post-diluizione 1500 mL/h, UF netta 100 mL/h: quanto vale la FF?",
+    "src": "Dubbi 11/12"
+   },
+   {
+    "a": "Trendelenburg · ferma l'UF (e riduci il Qb se serve) · bolo di fisiologica dal circuito (100-200 mL) · se non basta, altri boli e ricerca della causa · se persiste, restituisci il sangue e sospendi.",
+    "id": "n1211-07",
+    "k": "c",
+    "p": "Restituire il sangue rende solo il volume del circuito (circa 200-250 mL) e di solito chiude la seduta: il bolo dal circuito dà un volume simile senza fermare il trattamento.",
+    "q": "Ipotensione durante un'HD intermittente: che cosa fai, in ordine?",
+    "src": "Dubbi 11/12; pratica consolidata, verifica il protocollo del reparto",
+    "v": true
+   },
+   {
+    "a": "Cloruro: circa 6,8 mmol di calcio (272 mg), circa 3 volte di più; irritante per le vene, va in vena centrale.\nGluconato: circa 2,3 mmol (93 mg); si può dare in vena periferica.",
+    "d": "2027-01-15",
+    "id": "n1211-08",
+    "k": "n",
+    "p": "In citrato conta la quantità di calcio all'ora, non il sale: chiedi quale usa il reparto e a che diluizione.",
+    "q": "Calcio cloruro e calcio gluconato al 10%: quanto calcio in 10 mL, e dove si infondono?",
+    "src": "Dubbi 11/12; prontuario"
+   },
+   {
+    "a": "Piccole idrosolubili (< 500 Da: urea, creatinina) · medie molecole (> 500 Da: β2-microglobulina, 11,8 kDa) · legate alle proteine (indossil-solfato, p-cresil-solfato).",
+    "id": "n1211-09",
+    "k": "c",
+    "p": "Le legate alle proteine si tolgono male con qualsiasi tecnica: passa solo la frazione libera.",
+    "q": "Tossine uremiche: quali sono le tre classi, con un esempio ciascuna?",
+    "src": "Punti 11/12"
+   },
+   {
+    "a": "No: entra dopo il filtro, quindi il filtro non la vede. Al denominatore va solo ciò che entra nel filtro: il plasma più l'eventuale pre-diluizione (o PBP).",
+    "id": "n1211-10",
+    "k": "c",
+    "p": "Errore fatto l'11/12: 1600 / (7020 + 1500) ≈ 19% invece di 1600 / 7020 ≈ 23%.",
+    "q": "Frazione di filtrazione: la sostituzione in post-diluizione va anche al denominatore?",
+    "src": "Esercizio 11/12"
+   },
+   {
+    "a": "Lo stesso denominatore: tutto ciò che entra nel filtro, cioè plasma + pre-diluizione + PBP. Il post non c'è mai.",
+    "id": "n1211-11",
+    "k": "n",
+    "p": "FF = (pre + post + PBP + calo peso) ÷ denominatore. FD = plasma ÷ denominatore.",
+    "q": "Frazione di filtrazione e fattore di diluizione: che cosa hanno in comune?",
+    "src": "Appunti 11/12 (corretti)"
+   }
+  ],
+  "ordine": 3.5,
+  "target": "2026-12-19",
+  "titolo": "Lezione 11/12 · Punti e dubbi"
+ },
+ {
+  "id": "b4",
+  "ordine": 4,
+  "titolo": "Blocco 4 · Modalità",
+  "target": "2027-01-08",
+  "cards": [
+   {
+    "id": "b4-01",
+    "q": "Le tre scelte in sequenza per impostare una terapia sostitutiva?",
+    "a": "1) Famiglia: CKRT, intermittente, ibrida (PIRRT/SLED) o dialisi peritoneale.\n2) Se CKRT: SCUF, CVVH, CVVHD o CVVHDF.\n3) Diluizione: pre o post.",
+    "k": "c",
+    "src": "Guida 4.1"
+   },
+   {
+    "id": "b4-02",
+    "q": "Una modalità di terapia sostitutiva ha dimostrato di migliorare la sopravvivenza?",
+    "a": "No. Si sceglie in base a emodinamica, obiettivi e risorse.",
+    "k": "e",
+    "p": "Hemodiafe: IHD contro CVVHDF, nessuna differenza a 60 giorni.",
+    "src": "Guida 4.2"
+   },
+   {
+    "id": "b4-03",
+    "q": "Bozza 2026, Rec 5.2.1: quale modalità nel critico emodinamicamente instabile?",
+    "a": "CKRT o dialisi peritoneale acuta rispetto alla dialisi intermittente (2C). La PIRRT è un'alternativa accettabile.",
+    "k": "e",
+    "v": true,
+    "src": "Guida 4.2"
+   },
+   {
+    "id": "b4-04",
+    "q": "Oltre all'instabilità, quando preferisci la CKRT?",
+    "a": "Edema cerebrale o ipertensione endocranica, insufficienza epatica con encefalopatia, ECMO.",
+    "k": "c",
+    "src": "Guida 4.2"
+   },
+   {
+    "id": "b4-05",
+    "q": "Quando preferisci l'HD intermittente?",
+    "a": "Paziente stabile, fase di recupero, urgenza di togliere soluti in fretta (iperkaliemia grave, alcune intossicazioni).",
+    "k": "c",
+    "src": "Guida 4.2"
+   },
+   {
+    "id": "b4-06",
+    "q": "SCUF: che cosa fa e che cosa non fa?",
+    "a": "Solo UF, senza dialisato né sostituzione: toglie liquidi ma quasi nessun soluto. Inutile per uremia o iperkaliemia.",
+    "k": "c",
+    "src": "Guida 4.3"
+   },
+   {
+    "id": "b4-07",
+    "q": "Per l'urea conta di più la modalità o l'effluente?",
+    "a": "L'effluente: a parità di mL/kg/h, CVVH e CVVHD danno clearance dell'urea simili. La differenza vera è sulle molecole medie e sul circuito.",
+    "k": "c",
+    "src": "Guida 4.3"
+   },
+   {
+    "id": "b4-08",
+    "q": "Che vantaggio ha la CVVHD sul circuito?",
+    "a": "Usa la diffusione: meno UF e meno TMP, quindi meno emoconcentrazione. Il filtro tende a durare di più.",
+    "k": "c",
+    "src": "Guida 4.3"
+   },
+   {
+    "id": "b4-09",
+    "q": "Emofiltrazione ad alto volume (HVHF) in sepsi: che cosa dice la bozza 2026?",
+    "a": "Non raccomandata (Rec 5.3.2, 1B): nessun beneficio di mortalità (IVOIRE), più cambi di circuito e più costi.",
+    "k": "e",
+    "p": "La soglia di HVHF (> 35 o ≥ 45 mL/kg/h) va verificata nel PDF.",
+    "v": true,
+    "src": "Guida 4.3 e 5.3"
+   },
+   {
+    "id": "b4-10",
+    "q": "Come prolungare la vita del filtro senza farmaci (PP 5.6.2)?",
+    "a": "Catetere ben posizionato (punta in atrio destro), pre-diluizione, CVVHD o CVVHDF al posto della sola CVVH.",
+    "k": "c",
+    "v": true,
+    "src": "Guida 4.4"
+   },
+   {
+    "id": "b4-11",
+    "q": "Quale tampone nei liquidi in shock, epatopatia e acidosi lattica?",
+    "a": "Bicarbonato, non lattato: il lattato si metabolizza male (PP 5.7.1).",
+    "k": "c",
+    "src": "Guida 4.6"
+   },
+   {
+    "id": "b4-12",
+    "q": "Passare da CKRT a IHD o PIRRT è una sospensione?",
+    "a": "No: il paziente ha ancora bisogno di dialisi, cambia solo la modalità (PP 5.2.5).",
+    "k": "c",
+    "src": "Guida 4.2"
+   },
+   {
+    "id": "b4-13",
+    "q": "Scompenso cardiaco, K 4,5, creatinina stabile, bilancio +8 L, diuretici inefficaci. Modalità?",
+    "a": "Sovraccarico refrattario: SCUF, oppure UF netta con la modalità disponibile. Non serve ottimizzare la clearance dei soluti.",
+    "k": "s",
+    "src": "Guida 4.7"
+   },
+   {
+    "id": "b4-14",
+    "q": "Shock settico con noradrenalina alta, K 6,8, pH 7,05. Famiglia e modalità?",
+    "a": "CKRT. CVVHD o CVVHDF con soluzione a bicarbonato, dose standard senza HVHF; pre-diluizione se il circuito coagula.",
+    "k": "s",
+    "src": "Guida 4.7"
+   },
+   {
+    "id": "b4-15",
+    "q": "Perché usare pre e post-diluizione insieme?",
+    "a": "Permette flussi di sostituzione più alti con meno coagulazione rispetto alla sola post.",
+    "k": "c",
+    "src": "Guida 4.4"
+   },
+   {
+    "id": "b4-16",
+    "q": "PIRRT/SLED: durata e quando la scegli?",
+    "a": "Sessioni prolungate (circa 8-24 h); alternativa alla CKRT se l'instabilità è moderata, più flessibile e meno costosa.",
+    "k": "c",
+    "v": true,
+    "src": "Guida 4.2"
+   }
+  ]
+ },
+ {
+  "id": "l1812b",
+  "ordine": 4.2,
+  "titolo": "Lezione 18/12 · Circuito, sacche e casi",
+  "target": "2027-01-08",
+  "cards": [
+   {
+    "id": "l1812b-01",
+    "q": "Clogging e clotting: che cosa sono e quale pressione li segnala?",
+    "a": "Clogging: le proteine si depositano sulla membrana (seconda membrana, polarizzazione), cresce con la FF; la TMP sale piano piano. Clotting: coagulazione nelle fibre; sale la caduta di pressione nel filtro (pressure drop).",
+    "k": "c",
+    "p": "Con il clogging la clearance dei soluti cala prima degli allarmi: un filtro che arriva a 72 ore negli ultimi tempi depura meno di quanto dice l'effluente.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-02",
+    "q": "La TMP sale di colpo, oppure sale piano per ore: che cosa pensi nei due casi?",
+    "a": "Di colpo: un'ansa piegata (kink) sulla linea dopo il filtro, oppure un filtro che coagula. Piano piano: clogging, la membrana perde funzione.",
+    "k": "c",
+    "p": "Opinione della docente: con una TMP in salita, specie in convezione, valuta di cambiare il filtro prima del limite della macchina invece di alzare la dose.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-03",
+    "q": "Pressione di accesso molto negativa: le due cause da cercare e la prima mossa?",
+    "a": "Paziente con poco volume, oppure catetere che non funziona. Prima mossa: ridurre il flusso sangue.",
+    "k": "c",
+    "p": "La pressione di rientro, positiva, dipende soprattutto dalle resistenze del lume venoso del catetere.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-05",
+    "q": "In citrato, perché devi dire alla macchina quale sacca usi in post-diluizione?",
+    "a": "Perché Prismasol e Phoxilium hanno calcio diverso, e l'algoritmo della macchina calcola la reinfusione di calcio partendo da quella concentrazione. Se il calcio ionizzato non torna, controlla che la sacca impostata sia quella appesa.",
+    "k": "c",
+    "p": "Sulla Prismax non puoi cambiare tipo di sacca post a trattamento in corso: devi fermare e riprogrammare.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-06",
+    "q": "Prism0cal B22 nella CVVHDF in citrato: perché senza calcio e perché con poco bicarbonato?",
+    "a": "Senza calcio, perché un dialisato con calcio annullerebbe l'anticoagulazione del circuito. Bicarbonato 22 perché una parte del bicarbonato arriva dal citrato metabolizzato.",
+    "k": "c",
+    "p": "Alternativa: Biphozyl, anch'esso senza calcio ma con fosfato, usabile come dialisato in citrato.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-07",
+    "q": "Sacche con fosfato fin dall'inizio, anche se il paziente parte con il fosfato alto?",
+    "a": "Sì, secondo la docente e l'esperienza riportata in aula: la CKRT toglie il fosfato in modo così continuo che scende comunque. L'ipofosfatemia senza sacche con fosfato arriva di solito verso il quarto giorno.",
+    "k": "n",
+    "p": "Il fosfato va dosato. Anche con le sacche giuste, una dose alta può portare ipofosfatemia.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-08",
+    "q": "Prism0cal B22 appeso al posto del citrato nel PBP e Regiocit come dialisato: che cosa succede e che cosa fai?",
+    "a": "Il citrato passa al paziente per diffusione: accumulo di citrato, ipocalcemia e acidosi che la terapia medica non corregge. Rimedio: CVVHD senza citrato a dose alta, che lava via il citrato in poche ore.",
+    "k": "c",
+    "p": "Prevenzione: etichette sulla macchina e sacche conservate in modo ordinato.",
+    "src": "Lezione 18/12 (caso reale)"
+   },
+   {
+    "id": "l1812b-09",
+    "q": "Calo peso in CKRT: oltre quale velocità sale la mortalità, e come lo normalizzi?",
+    "a": "In genere non oltre 1,5-2 mL/kg/h. In un'analisi del trial RENAL, oltre 1,75 mL/kg/h la sopravvivenza a 90 giorni era peggiore rispetto a meno di 1,01. Normalizza sempre sul peso: 100 mL/h sono 2 mL/kg/h in un paziente di 50 kg.",
+    "k": "c",
+    "p": "Nell'edema polmonare si può superare, poi si rimodula. Bilancio da rivedere almeno 2-3 volte al giorno.",
+    "src": "Lezione 18/12; Murugan et al., JAMA Netw Open 2019"
+   },
+   {
+    "id": "l1812b-10",
+    "q": "Acidosi lattica da metformina: perché la dialisi funziona così bene, e quale modalità?",
+    "a": "Molecola piccola (165 Da come cloridrato), legame proteico trascurabile, Vd 1-5 L/kg; il 90% esce con le urine, quindi nell'anurico non c'è altra via. Diffusione; meglio prolungata o continua, per l'instabilità e il rebound dai tessuti.",
+    "k": "c",
+    "p": "Bicarbonato solo come ponte (pH < 7,10 con instabilità). Secondo la docente il citrato non è controindicato nell'acidosi di tipo B.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-11",
+    "q": "Acidosi da metformina, 75 kg, K 7, anurica: come imposti la CKRT?",
+    "a": "CVVHD a 40 mL/kg/h = 3000 mL/h (più il calo peso), Prismasol 2 per il potassio; da ridurre nelle ore successive. In diffusione pura la FF è circa 1%: il filtro coagula poco anche senza anticoagulazione.",
+    "k": "x",
+    "p": "In CVVHDF con citrato a 18 mmol/L, 40 prescritti diventano circa 32 efficaci (fattore 0,8): forse pochi qui.",
+    "src": "Lezione 18/12 (caso)"
+   },
+   {
+    "id": "l1812b-12",
+    "q": "Litio: quali danni renali cronici, e quando la dialisi nell'intossicazione acuta?",
+    "a": "Cronici: diabete insipido nefrogenico, nefrite interstiziale cronica, ipercalcemia. Acuta: sempre con aritmie o grave compromissione neurologica. In aula: Li > 2,5 con danno renale o > 4 senza.",
+    "k": "n",
+    "p": "EXTRIP 2015 usa soglie diverse (raccomandata se Li > 4,0 con funzione renale ridotta): chiedi da dove vengono quelle della lezione.",
+    "src": "Lezione 18/12; Decker et al., EXTRIP 2015"
+   },
+   {
+    "id": "l1812b-13",
+    "q": "CKRT in ECMO: accesso separato o attacco al circuito, e quale regola per il rientro?",
+    "a": "Accesso separato: niente interferenze, ma pochi siti e rischio di sanguinamento in eparina. Attacco all'ECMO: risparmi una cannulazione. Regola: il rientro della CKRT non va mai dopo l'ossigenatore (l'ossigenatore deve fermare l'aria).",
+    "k": "c",
+    "p": "Le pressioni dell'ECMO costringono spesso ad abbassare il flusso sangue, quindi la FF sale e il filtro coagula: a volte serve il citrato anche in eparina, con il calcio in una via del paziente.",
+    "src": "Lezione 18/12, ultima parte"
+   },
+   {
+    "id": "l1812b-14",
+    "q": "ECMO, CVVH: il flusso sangue scende da 200 a 130 e la FF da 22% sale a 31%; il filtro coagula e il potassio sale. Più pre-diluizione?",
+    "a": "No: la FF resta alta. Passa alla diffusione: dialisato 2000, poca convezione. Con 130 di flusso sangue la FF scende al 19% e il potassio si controlla.",
+    "k": "x",
+    "p": "Il flusso sangue pesa moltissimo sulla FF; la diffusione quasi non la tocca.",
+    "src": "Lezione 18/12 (caso)"
+   }
+  ]
+ },
+ {
+  "id": "sac",
+  "ordine": 4.3,
+  "titolo": "Sacche · Concentrazioni",
+  "target": "2027-01-08",
+  "cards": [
+   {
+    "id": "sac-01",
+    "q": "Sacche Vantive: quali sono senza calcio e quali hanno fosfato?",
+    "a": "Senza calcio (per il citrato): Regiocit, Prism0cal B22, Biphozyl.\nCon calcio: Prismasol 2 e 4 (1,75), Phoxilium (1,25).\nCon fosfato: Phoxilium (1,2), Biphozyl (1,0). Tutte le altre: 0.",
+    "k": "c",
+    "p": "Per ogni sacca fatti tre domande: c'è calcio? c'è fosfato? quanto tampone? Il resto viene da sé.",
+    "src": "Schede tecniche Vantive"
+   },
+   {
+    "id": "sac-03",
+    "q": "Prism0cal B22: composizione (mmol/L)?",
+    "a": "Calcio 0 · bicarbonato 22 · lattato 3 · magnesio 0,75 · sodio 140 · cloro 120,5.\nPotassio e glucosio: leggili sull'etichetta della sacca del tuo reparto (esistono versioni con potassio 4 e senza potassio).",
+    "k": "n",
+    "p": "Senza calcio perché il calcio del dialisato annullerebbe il citrato nel filtro. Bicarbonato solo 22 perché il citrato metabolizzato ne aggiunge: ogni mmol di citrato ne dà 3.",
+    "v": true,
+    "src": "Etichette FDA e Health Canada; versione europea da verificare sulla sacca"
+   },
+   {
+    "id": "sac-04",
+    "q": "Biphozyl: composizione (mmol/L)?",
+    "a": "Calcio 0 · fosfato 1,0 · bicarbonato 22 · potassio 4 · magnesio 0,75 · sodio 140 · cloro 122.\nNiente glucosio né lattato.",
+    "k": "n",
+    "p": "In aula è stato detto fosfato 1,2: la scheda tecnica dice 1,0 (1,2 è il Phoxilium). Uso: fase post-acuta con pH, potassio e fosfato normali, oppure con un'altra fonte di tampone come il citrato.",
+    "src": "Scheda tecnica Biphozyl (HPRA 2024)"
+   },
+   {
+    "id": "sac-05",
+    "q": "Phoxilium: composizione (mmol/L)?",
+    "a": "Calcio 1,25 · fosfato 1,2 · bicarbonato 30 · potassio 4 · magnesio 0,6 · sodio 140 · cloro 115,9.\nNiente glucosio né lattato.",
+    "k": "n",
+    "p": "Si usa quando pH e potassio sono tornati normali: potassio e fosfato fisiologici evitano ipokaliemia e ipofosfatemia nelle CKRT lunghe.",
+    "src": "Scheda tecnica Phoxilium (emc 2025); Nalesso et al. 2021"
+   },
+   {
+    "id": "sac-06",
+    "q": "Prismasol 2 e Prismasol 4: composizione e unica differenza?",
+    "a": "Calcio 1,75 · magnesio 0,5 · bicarbonato 32 + lattato 3 · glucosio 6,1 · sodio 140 · fosfato 0.\nUnica differenza: potassio 2 o 4 (cloro 111,5 o 113,5).",
+    "k": "n",
+    "p": "Stesso colore della sacca: lo scambio fra 2 e 4 è un errore facile. Glucosio 6,1 mmol/L ≈ 110 mg/dL.",
+    "src": "Schede tecniche Prismasol 2 e 4 (emc 2025)"
+   },
+   {
+    "id": "sac-07",
+    "q": "Metti in fila le sacche per calcio. Perché quelle per il citrato non ne hanno?",
+    "a": "Prismasol 1,75 > Phoxilium 1,25 > Prism0cal B22 = Biphozyl = Regiocit 0.\nIl citrato anticoagula perché lega il calcio nel circuito: un dialisato o un pre-filtro con calcio lo riporterebbe nel filtro e annullerebbe l'effetto.",
+    "k": "c",
+    "src": "Schede tecniche"
+   },
+   {
+    "id": "sac-08",
+    "q": "Quali sacche contengono fosfato, e quanto?",
+    "a": "Phoxilium 1,2 · Biphozyl 1,0 · tutte le altre 0 (Prismasol 2 e 4, Prism0cal B22, Regiocit).",
+    "k": "n",
+    "p": "Senza sacche con fosfato l'ipofosfatemia compare in genere intorno al 4° giorno. A Padova il fosfato a fine trattamento era 0,71 mmol/L con Prismasol 2 e 1,40 con Phoxilium.",
+    "src": "Schede tecniche; Nalesso et al. 2021; lezione 18/12"
+   },
+   {
+    "id": "sac-09",
+    "q": "Metti in fila le sacche per tampone (bicarbonato).",
+    "a": "Prismasol 32 + lattato 3 (circa 35) > Phoxilium 30 > Prism0cal B22 e Biphozyl 22 > Regiocit 0.\nIl tampone del Regiocit è il citrato: 18 mmol/L, ogni mmol metabolizzata dà 3 mmol di bicarbonato.",
+    "k": "n",
+    "p": "Con un'acidosi metabolica grave si parte dal Prismasol. Nello studio di Padova sei trattamenti con Phoxilium sono tornati al Prismasol per pH < 7,30 e bicarbonato < 18.",
+    "src": "Schede tecniche; Nalesso et al. 2021"
+   },
+   {
+    "id": "sac-10",
+    "q": "Magnesio nelle sacche: quanto, e perché quelle per il citrato ne hanno di più?",
+    "a": "Prismasol 0,5 · Phoxilium 0,6 · Prism0cal B22 e Biphozyl 0,75 mmol/L.\nIl citrato lega anche il magnesio, che poi si perde nell'effluente: le sacche pensate per il citrato ne hanno un po' di più.",
+    "k": "n",
+    "src": "Schede tecniche"
+   },
+   {
+    "id": "sac-11",
+    "q": "Glucosio e lattato: in quali sacche ci sono?",
+    "a": "Prismasol: glucosio 6,1 e lattato 3 mmol/L.\nPhoxilium e Biphozyl: né glucosio né lattato.\nPrism0cal B22: lattato 3; il glucosio controllalo sull'etichetta.",
+    "k": "n",
+    "p": "Con sacche senza glucosio controlla la glicemia: la docente ha segnalato il rischio di ipoglicemia.",
+    "v": true,
+    "src": "Schede tecniche; lezione 18/12"
+   },
+   {
+    "id": "sac-12",
+    "q": "CVVH con Phoxilium da 4 giorni, paziente anurico: fosfato 2,0 mmol/L, bicarbonato 17. Che cosa cambi?",
+    "a": "Passa a una sacca senza fosfato e con più tampone (Prismasol 2 o 4 secondo il potassio). Valuta di aggiungere diffusione (CVVHDF o CVVHD): a Padova l'iperfosfatemia con Phoxilium compariva soprattutto in CVVH e negli anurici.",
+    "k": "s",
+    "p": "Nello stesso lavoro il Phoxilium è sconsigliato con potassio > 5,5 o fosfato > 1,8 mmol/L.",
+    "src": "Nalesso et al. 2021"
+   },
+   {
+    "id": "sac-13",
+    "q": "Potassio 6,8 mmol/L, CVVHDF senza citrato: quale sacca? Perché non quella a potassio 0?",
+    "a": "Prismasol 2 (potassio 2), da passare a potassio 4 quando il potassio si normalizza. Il potassio 0 lo fa scendere troppo in fretta e sotto il normale: la docente lo considera troppo pericoloso.",
+    "k": "s",
+    "p": "La CKRT porta il siero verso la composizione del liquido: con potassio 2 il siero tende a 2, non a 4. Per questo poi si cambia sacca.",
+    "src": "Lezione 18/12; guida 8.4"
+   },
+   {
+    "id": "sac-14",
+    "q": "Citrato al 4% e dialisati Ci-Ca (Fresenius): quali concentrazioni?",
+    "a": "Citrato trisodico 4% = 136 mmol/L (40 g/L ÷ 294 g/mol), contro 18 del Regiocit.\nCi-Ca K2 o K4: sodio 133 · bicarbonato 20 · calcio 0 · magnesio 0,75 · potassio 2 o 4 mmol/L.",
+    "k": "n",
+    "p": "Il citrato trisodico porta tre sodi per ogni citrato: il dialisato più povero di sodio e di bicarbonato compensa il sodio e il tampone che arrivano dal citrato.",
+    "src": "Tabella dei liquidi GSTT (Clin Kidney J 2020); calcolo"
+   },
+   {
+    "id": "sac-15",
+    "q": "MultiBic (Fresenius, senza citrato): composizione?",
+    "a": "Sodio 140 · calcio 1,5 · magnesio 0,5 · bicarbonato 35 · glucosio 5,55 (1 g/L) · potassio 0, 2, 3 o 4 mmol/L · niente fosfato.",
+    "k": "n",
+    "p": "È l'equivalente Fresenius del Prismasol. In aula: esiste anche una versione con fosfato.",
+    "src": "Scheda tecnica multiBic (HPRA 2025)"
+   }
+  ]
+ },
+ {
+  "id": "l1912",
+  "ordine": 4.4,
+  "titolo": "Lezione 19/12 · Prescrizione su misura, sodio e citrato",
+  "target": "2027-01-08",
+  "cards": [
+   {
+    "id": "l1912-01",
+    "q": "Disnatremia grave in CKRT: dov'è il rischio?",
+    "a": "Le sacche hanno sodio 140: la CKRT porta il sodio del paziente verso 140, tanto più in fretta quanto più alta è la dose. Il rischio è una correzione troppo rapida: demielinizzazione osmotica nell'iponatriemia cronica, edema cerebrale nell'ipernatriemia cronica.",
+    "k": "c",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-01b",
+    "q": "Iponatriemia cronica: quale velocità di correzione non superi?",
+    "a": "Non oltre 10 mmol/L nelle prime 24 h e 8 mmol/L in ciascun giorno successivo (linea guida europea 2014).",
+    "k": "n",
+    "p": "Nell'ipernatriemia cronica il limite di solito citato è circa 0,5 mmol/L all'ora (10-12 al giorno).",
+    "v": true,
+    "src": "Linea guida europea sull'iponatriemia 2014; lezione 19/12"
+   },
+   {
+    "id": "l1912-02",
+    "q": "Ipernatriemia in CKRT: come rallenti la correzione del sodio?",
+    "a": "Alzi il sodio dei liquidi (salina ipertonica aggiunta alle sacche) oppure infondi ipertonica sulla linea venosa. In più: dose più bassa, prelievi ravvicinati, aggiusti strada facendo.",
+    "k": "c",
+    "p": "Se la CKRT si ferma, ferma anche l'ipertonica: da sola correggerebbe il sodio nella direzione sbagliata.",
+    "src": "Lezione 19/12; Rosner e Connor, CJASN 2018"
+   },
+   {
+    "id": "l1912-02b",
+    "q": "Iponatriemia in CKRT: come rallenti la correzione del sodio?",
+    "a": "Abbassi il sodio dei liquidi (acqua sterile nelle sacche) oppure infondi glucosata 5%. In più: dose più bassa, prelievi ravvicinati, aggiusti strada facendo.",
+    "k": "c",
+    "p": "Se la CKRT si ferma, ferma anche la glucosata: da sola correggerebbe il sodio nella direzione sbagliata.",
+    "src": "Lezione 19/12; Rosner e Connor, CJASN 2018"
+   },
+   {
+    "id": "l1912-03",
+    "q": "Perché il sodio dell'emogas e quello del laboratorio non coincidono?",
+    "a": "L'emogas usa un elettrodo diretto, sul campione non diluito; il laboratorio un elettrodo indiretto, dopo diluizione. Con proteine basse il metodo indiretto sovrastima il sodio.",
+    "k": "c",
+    "p": "Con l'ipoalbuminemia il metodo diretto (emogas) è più affidabile. In aula la docente ha detto di non saperne il motivo: è questo.",
+    "src": "J Clin Monit Comput 2016; lezione 19/12"
+   },
+   {
+    "id": "l1912-03b",
+    "q": "Sodio di emogas e laboratorio in terapia intensiva: quanto spesso differiscono, e quale valore segui?",
+    "a": "Circa 1 campione su 4 differisce di almeno 4 mmol/L. Segui la tendenza sempre con lo stesso metodo.",
+    "k": "n",
+    "src": "J Clin Monit Comput 2016; lezione 19/12"
+   },
+   {
+    "id": "l1912-04",
+    "q": "Da dove viene il «rapporto 1 a 10» del Regiocit? E il citrato al 4% allo stesso Qb?",
+    "a": "PBP (mL/h) = Qb (mL/min) × 60 × citratemia ÷ concentrazione del citrato.\nRegiocit (18 mmol/L), citratemia 3: Qb 120 × 60 × 3 ÷ 18 = 1200 mL/h, cioè PBP = 10 × Qb.\nCitrato 4% (136 mmol/L), Qb 120, citratemia 3: 120 × 60 × 3 ÷ 136 ≈ 159 mL/h (≈ 212 con citratemia 4, lo standard con il 4%).",
+    "k": "x",
+    "p": "Con citratemia 2,5 e Regiocit il PBP scende a 1000 mL/h a parità di Qb.",
+    "src": "Lezione 19/12 (formula della docente)"
+   },
+   {
+    "id": "l1912-05",
+    "q": "Paziente con transaminasi e lattato un po' alti: rinunci al citrato?",
+    "a": "Non per forza. Alcuni centri partono con una citratemia più bassa (2,3-2,5 invece di 3) e salgono se tutto va bene; il calcio ionizzato post-filtro resta di solito intorno a 0,3-0,4. La docente fa lo stesso: a volte il post-filtro si avvicina a 0,5, ma il circuito regge meglio che senza citrato.",
+    "k": "c",
+    "d": "2027-01-15",
+    "p": "È esperienza clinica (aula), non una regola delle linee guida. Il monitoraggio stretto è la condizione.",
+    "src": "Lezione 19/12 (discussione)"
+   },
+   {
+    "id": "l1912-06",
+    "q": "Vuoi dare meno citrato al paziente senza toccare la citratemia: che cosa cambi?",
+    "a": "Alzi il dialisato (per esempio da 1000 a 1300 mL/h con Qb 100 e PBP 1000): più complessi calcio-citrato escono con l'effluente, meno citrato torna al paziente.\nAl contrario, abbassando il dialisato ne arriva di più (più bicarbonato).",
+    "k": "c",
+    "d": "2027-01-15",
+    "p": "Gli schemi delle ditte contano già questa perdita: secondo la slide il 30-60% del citrato esce con l'effluente. La stessa leva serve nell'alcalosi metabolica, insieme alla riduzione della citratemia.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-07",
+    "q": "Acidosi metabolica in citrato, con rapporto calcio totale/ionizzato normale e compenso del calcio stabile: che cosa fai?",
+    "a": "Probabilmente non è accumulo: il citrato è metabolizzato, ma arriva troppo poco bicarbonato. Dai più citrato al paziente: alzi la citratemia, oppure riduci il dialisato (meno citrato perso nell'effluente).",
+    "k": "s",
+    "d": "2027-01-15",
+    "p": "Prima escludi l'accumulo (compenso del calcio in salita, calcio ionizzato in calo, rapporto vicino a 2,5). Pensare a ogni acidosi come accumulo porta a togliere il citrato quando servirebbe il contrario.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-08",
+    "q": "Sospetto accumulo di citrato: quando lo togli subito e quando provi a correggere?",
+    "a": "Paziente in peggioramento rapido (emodinamica, acidosi in salita): lo togli ai primi segnali. Paziente stabile: puoi provare a correggere (meno citrato, più dialisato) e rivalutare nella giornata, insieme ai rianimatori.",
+    "k": "s",
+    "d": "2027-01-15",
+    "p": "Effetti dell'accumulo: acidosi ad anion gap alto, ipocalcemia sistemica, minore contrattilità, vasoplegia.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-08b",
+    "q": "Rapporto calcio totale/ionizzato nel sospetto accumulo: quale trappola?",
+    "a": "Un'ipoalbuminemia grave altera il rapporto: guarda anche la clinica.",
+    "k": "c",
+    "d": "2027-01-15",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-09",
+    "q": "Schemi degli infermieri per il compenso del calcio: quale errore è successo, e quale regola lo evita?",
+    "a": "Il compenso è stato alzato turno dopo turno fino al 150-190% senza chiamare il medico. Regole proposte: se il compenso cambia in due turni consecutivi si avvisa il medico; ogni 6 ore si guarda tutto l'emogas (pH, bicarbonato, lattato), non solo il calcio.",
+    "k": "c",
+    "d": "2027-01-15",
+    "p": "Un compenso che sale sempre è un segnale di accumulo, non solo un numero da inseguire.",
+    "src": "Lezione 19/12 (discussione)"
+   },
+   {
+    "id": "l1912-10",
+    "q": "Effluente 3750 mL/h + UF 150, Qb 200, ematocrito 30%: che cosa succede a FF e fattore di diluizione passando da CVVH a CVVHDF e CVVHD?",
+    "a": "Plasma 8400 mL/h.\nCVVH pre 2500 / post 1250: FF 36%, FD 0,77.\nCVVH pre 3000 / post 750: FF 34%, FD 0,74 (la FF quasi non cambia, la dose reale scende).\nCVVHDF dialisato 2000, pre 1000, post 750: FF 20%, FD 0,89.\nCVVHD 3750: FF 2% (solo il calo peso), FD 1.",
+    "k": "x",
+    "p": "In CVVH, aggiungere pre-diluizione abbassa poco la FF e taglia la dose erogata: con effluenti alti serve la diffusione. Qb ed ematocrito sono ipotesi per il calcolo; i numeri della slide erano simili.",
+    "src": "Lezione 19/12 (caso, ricalcolato)"
+   },
+   {
+    "id": "l1912-11",
+    "q": "Effluente intorno a 4 L/h: perché la CVVHDF è la scelta comoda?",
+    "a": "Distribuisce la dose su più sacche (meno cambi e meno fermi), tiene la FF più bassa della CVVH e il fattore di diluizione più vicino a 1. La CVVHD pura funziona sulla carta, ma con un solo dialisato molto alto: cambi sacca continui e un Qb adeguato perché il dialisato si saturi.",
+    "k": "c",
+    "p": "Una sacca non cambiata ferma la macchina: è un problema pratico non da poco.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-12",
+    "q": "Peritonite post-operatoria, niente citrato, eparina controindicata: come ottimizzi la CVVHDF?",
+    "a": "Qb il più alto possibile (200-250) per tenere bassa la FF (circa 13% nell'esempio), effluente almeno 30 mL/kg/h all'inizio, e un filtro che coagula poco: l'oXiris, con eparina innestata. Evita membrane che richiedono eparina.",
+    "k": "s",
+    "p": "Con il citrato la stessa paziente farebbe CVVHDF a Qb 120 con PBP 1200; l'oXiris si può cambiare a 24 h per riavere un filtro pronto ad adsorbire (circa 500 euro contro circa 250 di un set standard, dato di aula).",
+    "src": "Lezione 19/12 (caso)"
+   },
+   {
+    "id": "l1912-13",
+    "q": "Prima di un'emoperfusione con polimixina B, che cosa dosi e perché?",
+    "a": "L'attività dell'endotossina (EAA): il trattamento è costoso e va riservato a chi ha molta endotossina.",
+    "k": "c",
+    "d": "2027-02-06",
+    "p": "I trial EUPHRATES e TIGRIS sono nelle carte del blocco 10.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-13b",
+    "q": "Emoperfusione con polimixina B: come va una seduta?",
+    "a": "Lo standard giapponese è di 2 ore a 80-120 mL/min. La docente fa 100 minuti a Qb 120, anche senza eparina sistemica (solo priming eparinato): è una sua scelta, la scheda tecnica chiede l'eparina.",
+    "k": "n",
+    "d": "2027-02-06",
+    "p": "Si può fare anche prima di avviare la CKRT.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912-14",
+    "q": "La docente: «FF 31%, ma siamo in citrato, non ci interessa». È vero del tutto?",
+    "a": "In parte. Il citrato protegge dalla coagulazione, quindi la FF conta meno per la durata del filtro. Ma la FF alta concentra il sangue e favorisce il deposito di proteine (clogging): la clearance cala anche se il filtro non coagula.",
+    "k": "c",
+    "p": "È un'area di incertezza: tieni d'occhio la TMP e la caduta di pressione, non solo l'allarme di coagulazione.",
+    "src": "Lezione 19/12; ragionamento sulle lezioni del 18/12"
+   },
+   {
+    "id": "l1912-15",
+    "q": "Qual è il trattamento «evergreen» della docente, e perché?",
+    "a": "La CVVHD con citrato al 4% (Multifiltrate, dialisato Ci-Ca, citratemia 4): niente pre-diluizione quindi buona efficienza diffusiva, controllo del citrato semplice, e possibilità di usare un filtro a cut-off più alto (EMiC2).",
+    "k": "c",
+    "p": "Opinione personale, legata al monitor. In CVVHD la FF è quasi nulla.",
+    "src": "Lezione 19/12"
+   }
+  ]
+ },
+ {
+  "id": "b5",
+  "ordine": 5,
+  "titolo": "Blocco 5 · Prescrizione e dose",
+  "target": "2027-01-08",
+  "cards": [
+   {
+    "id": "b5-01",
+    "q": "Le otto voci di una prescrizione CKRT?",
+    "a": "Modalità · dose (mL/kg/h) · Qb · liquidi (dialisato, pre, post) · UF netta · anticoagulazione · temperatura e accesso · monitoraggio.",
+    "k": "c",
+    "src": "Guida 5.2"
+   },
+   {
+    "id": "b5-02",
+    "q": "Quale dose raccomanda la bozza 2026 nell'adulto in CKRT?",
+    "a": "Effluente erogato di 20-25 mL/kg/h (Rec 5.3.1, 1B).",
+    "k": "e",
+    "p": "RENAL (1508 pazienti) e ATN (1124): 35-40 mL/kg/h non danno benefici.",
+    "src": "Guida 5.3"
+   },
+   {
+    "id": "b5-03",
+    "q": "Perché si prescrive circa 25 mL/kg/h per erogarne circa 20?",
+    "a": "I fermi (filtro, sacche, esami, trasporti, allarmi) abbassano la dose erogata, di solito al 75-90% di quella prescritta.",
+    "k": "c",
+    "src": "Guida 5.4"
+   },
+   {
+    "id": "b5-04",
+    "q": "Indicatori di qualità della dose secondo la bozza 2026?",
+    "a": "Fermo (downtime) < 20% del tempo; rapporto erogato/prescritto ≥ 80%; durata del filtro; accuratezza dell'UF.",
+    "k": "n",
+    "v": true,
+    "src": "Guida 5.4"
+   },
+   {
+    "id": "b5-05",
+    "q": "80 kg, 25 mL/kg/h, fermo di 4 h su 24: dose erogata?",
+    "a": "2000 × 20/24 = 1667 mL/h ≈ 20,8 mL/kg/h (83% del prescritto).",
+    "k": "x",
+    "src": "Guida 5.4"
+   },
+   {
+    "id": "b5-06",
+    "q": "80 kg, 25 mL/kg/h, fermo di 5 h su 24: dose erogata?",
+    "a": "2000 × 19/24 = 1583 mL/h ≈ 19,8 mL/kg/h (79%): sotto l'obiettivo dell'80%.",
+    "k": "x",
+    "src": "Guida 5.15"
+   },
+   {
+    "id": "b5-07",
+    "q": "75 kg, 25 mL/kg/h (1875 mL/h), fermo di 3 h: dose erogata e rapporto?",
+    "a": "1875 × 21/24 = 1641 mL/h = 21,9 mL/kg/h; rapporto 87,5%.",
+    "k": "x",
+    "src": "Guida 5.12"
+   },
+   {
+    "id": "b5-08",
+    "q": "Con BMI ≥ 30 su quale peso calcoli la dose (PP 5.3.1)?",
+    "a": "Sul peso ideale o corretto, non su quello reale, per non sovradosare. La scelta va dichiarata nel protocollo.",
+    "k": "c",
+    "src": "Guida 5.5"
+   },
+   {
+    "id": "b5-09",
+    "q": "Formula del peso corretto?",
+    "a": "Peso ideale + 0,4 × (peso reale − peso ideale).",
+    "k": "n",
+    "src": "Guida 5.5"
+   },
+   {
+    "id": "b5-10",
+    "q": "Peso ideale (Devine) in centimetri?",
+    "a": "Uomo: 0,9055 × cm − 88\nDonna: 0,9055 × cm − 92,5",
+    "k": "n",
+    "src": "Guida 5.5"
+   },
+   {
+    "id": "b5-11",
+    "q": "Uomo di 120 kg e 170 cm: peso ideale e corretto?",
+    "a": "Ideale: 0,9055 × 170 − 88 ≈ 65,9 kg\nCorretto: 65,9 + 0,4 × 54,1 ≈ 87,5 kg",
+    "k": "x",
+    "src": "Guida 5.15"
+   },
+   {
+    "id": "b5-12",
+    "q": "Come si calcola la FF in presenza di pre-diluizione?",
+    "a": "FF = (Q pre + Q post + UF netta) / (Q plasma + Q pre).",
+    "k": "n",
+    "src": "Guida 5.7"
+   },
+   {
+    "id": "b5-13",
+    "q": "Qb 120 mL/min, ematocrito 35%, post 2000 mL/h, UF netta 100 mL/h: FF? Che cosa cambi?",
+    "a": "Q plasma = 120 × 0,65 × 60 = 4680 mL/h; FF = 2100/4680 ≈ 45%: troppo alta. Alza il Qb, sposta sostituzione in pre, usa più dialisato (CVVHDF), riduci la convezione.",
+    "k": "x",
+    "src": "Guida 5.12"
+   },
+   {
+    "id": "b5-14",
+    "q": "Come correggi la dose per la pre-diluizione?",
+    "a": "Fattore f = Q plasma / (Q plasma + Q pre). Clearance efficace ≈ effluente × f.",
+    "k": "n",
+    "p": "Con molta pre-diluizione si alza la prescrizione. È una stima semplificata.",
+    "src": "Guida 5.8"
+   },
+   {
+    "id": "b5-15",
+    "q": "Q plasma 6300 mL/h e pre-diluizione 1000 mL/h: quanto vale f?",
+    "a": "6300 / 7300 ≈ 0,86: perdi circa il 14% di efficacia.",
+    "k": "x",
+    "src": "Guida 5.8"
+   },
+   {
+    "id": "b5-16",
+    "q": "Bozza 2026: come si prescrive l'UF netta?",
+    "a": "Ogni giorno, individualizzata nel ritmo e nei tempi, evitando rimozioni rapide (PP 5.8.1-5.8.2); mai oltre il refilling.",
+    "k": "c",
+    "v": true,
+    "src": "Guida 5.9"
+   },
+   {
+    "id": "b5-17",
+    "q": "Sito del catetere per la CKRT, in ordine di preferenza?",
+    "a": "1) Giugulare interna destra 2) femorale 3) giugulare sinistra. Succlavia da evitare (stenosi).",
+    "k": "c",
+    "v": true,
+    "src": "Guida 5.10"
+   },
+   {
+    "id": "b5-18",
+    "q": "Si cambia il catetere di routine? Si può usare la fistola AV?",
+    "a": "No al cambio di routine: solo per disfunzione o infezione (PP 5.4.6). No alla fistola per la CKRT (PP 5.4.4).",
+    "k": "c",
+    "v": true,
+    "src": "Guida 5.10"
+   },
+   {
+    "id": "b5-19",
+    "q": "Perché la CKRT raffredda il paziente e che cosa fai?",
+    "a": "Il sangue si raffredda nel circuito extracorporeo: si scaldano i liquidi e il sangue di ritorno. Ricorda che maschera la febbre.",
+    "k": "c",
+    "src": "Guida 5.9 e 9.5"
+   },
+   {
+    "id": "b5-20",
+    "q": "Il Kt/V si usa in CKRT?",
+    "a": "No: ha limiti con le tecniche continue e convettive. In CKRT la dose è l'effluente; il Kt/V resta per IHD e PIRRT (3,9 a settimana nella bozza).",
+    "k": "c",
+    "src": "Guida 5.3"
+   },
+   {
+    "id": "b5-21",
+    "q": "Ripartisci 1875 mL/h di effluente in CVVHDF come nell'esempio della guida.",
+    "a": "Dialisato 1000 + pre 300 + post 500 + UF netta 75 = 1875 mL/h.",
+    "k": "x",
+    "src": "Guida 5.6"
+   }
+  ]
+ },
+ {
+  "id": "sic",
+  "ordine": 6,
+  "titolo": "Sicurezza ed errori",
+  "target": "2027-01-09",
+  "cards": [
+   {
+    "id": "sic-01",
+    "q": "Davanti a un allarme, qual è la prima regola?",
+    "a": "Prima il paziente, poi la macchina: pressione, saturazione, ECG, stato di coscienza.",
+    "k": "c",
+    "src": "Guida 9.2"
+   },
+   {
+    "id": "sic-02",
+    "q": "Errore: sacca con calcio montata come PBP o dialisato in un circuito a citrato. Che cosa succede?",
+    "a": "Il calcio annulla l'anticoagulazione nel filtro, che coagula. Si previene controllando l'etichetta a ogni cambio sacca.",
+    "k": "c",
+    "src": "Guida 9.6"
+   },
+   {
+    "id": "sic-03",
+    "q": "Errore: liquido senza potassio in un paziente con potassio basso. Prevenzione?",
+    "a": "Rischio di ipokaliemia e aritmie. Scegli il liquido in base al potassio sierico e rivalutalo spesso.",
+    "k": "c",
+    "src": "Guida 9.6"
+   },
+   {
+    "id": "sic-04",
+    "q": "Errore: dose impostata in mL/h invece che in mL/kg/h, o peso sbagliato. Prevenzione?",
+    "a": "Ordine standardizzato con peso e calcolo scritti; doppio controllo.",
+    "k": "c",
+    "src": "Guida 9.6"
+   },
+   {
+    "id": "sic-05",
+    "q": "Errore: lattato come tampone in shock o epatopatia. Conseguenza?",
+    "a": "Il lattato si accumula. Si usano soluzioni a bicarbonato.",
+    "k": "c",
+    "src": "Guida 9.6"
+   },
+   {
+    "id": "sic-06",
+    "q": "Errore: eparina in un paziente con sospetta HIT. Come si previene?",
+    "a": "Allerta in cartella e protocollo; stop a ogni eparina, compresi lavaggi e lock del catetere.",
+    "k": "c",
+    "src": "Guida 9.6"
+   },
+   {
+    "id": "sic-07",
+    "q": "Che cosa controlli a ogni turno in CKRT?",
+    "a": "Pressioni e allarmi · bilancio idrico · temperatura · sacche ed etichette · esami (elettroliti, fosfato, iCa se citrato) · farmaci · ore di fermo.",
+    "k": "c",
+    "src": "Guida 10.7"
+   },
+   {
+    "id": "sic-08",
+    "q": "Che cosa controlli prima di iniziare una CKRT?",
+    "a": "Identità, indicazione, ordine con peso, dose e liquidi scritti, accesso testato, anticoagulazione e controindicazioni (HIT, sanguinamento), decisione condivisa.",
+    "k": "c",
+    "src": "Guida 10.7"
+   },
+   {
+    "id": "sic-09",
+    "q": "Che cosa chiede la bozza 2026 ai programmi di CKRT (PP 5.10)?",
+    "a": "Ordini standardizzati, formazione e indicatori di qualità (fermo < 20%, erogato/prescritto ≥ 80%, durata del filtro).",
+    "k": "c",
+    "v": true,
+    "src": "Guida 9.6"
+   },
+   {
+    "id": "sic-10",
+    "q": "Rischio clinico: approccio reattivo e approccio proattivo?",
+    "a": "Reattivo: si analizza dopo l'evento (segnalazione, analisi delle cause profonde). Proattivo: si mappano i rischi prima (per esempio FMEA, checklist, procedure) per prevenirli.",
+    "k": "c",
+    "p": "FMEA: failure mode and effects analysis. È il tema della lezione del 9/1.",
+    "src": "Rischio clinico, conoscenza generale"
+   },
+   {
+    "id": "sic-11",
+    "q": "«RCA» ha due significati in questo master: quali?",
+    "a": "Regional citrate anticoagulation (anticoagulazione regionale con citrato) e root cause analysis (analisi delle cause profonde di un evento avverso).",
+    "k": "c",
+    "src": "Glossario"
+   }
+  ]
+ },
+ {
+  "id": "b7",
+  "ordine": 7,
+  "titolo": "Blocco 7 · Citrato regionale",
+  "target": "2027-01-15",
+  "cards": [
+   {
+    "id": "b7-01",
+    "q": "Meccanismo del citrato regionale in una frase?",
+    "a": "Infuso prima del filtro, chela il calcio ionizzato e blocca la coagulazione solo nel circuito; il calcio si reinfonde al paziente.",
+    "k": "c",
+    "src": "Guida 7.2"
+   },
+   {
+    "id": "b7-02",
+    "q": "Che fine fa il citrato infuso?",
+    "a": "Una parte esce con l'effluente (complesso calcio-citrato); il resto torna al paziente ed è metabolizzato (fegato, muscolo, rene) nel ciclo di Krebs.",
+    "k": "c",
+    "src": "Guida 7.2"
+   },
+   {
+    "id": "b7-03",
+    "q": "Quanto bicarbonato genera 1 mmol di citrato metabolizzato?",
+    "a": "Circa 3 mmol.",
+    "k": "n",
+    "p": "Da qui l'alcalosi metabolica quando il citrato è in eccesso.",
+    "src": "Guida 7.2"
+   },
+   {
+    "id": "b7-04",
+    "q": "Perché in citrato i liquidi sono senza calcio e con meno sodio e bicarbonato?",
+    "a": "Il calcio annullerebbe l'anticoagulazione; il citrato trisodico porta sodio e, una volta metabolizzato, bicarbonato: vanno compensati.",
+    "k": "c",
+    "src": "Guida 7.2"
+   },
+   {
+    "id": "b7-05",
+    "q": "Target del calcio ionizzato post-filtro?",
+    "a": "Circa 0,25-0,35 mmol/L (alcuni protocolli fino a 0,45). Dice se il circuito è anticoagulato.",
+    "k": "n",
+    "src": "Guida 7.3"
+   },
+   {
+    "id": "b7-06",
+    "q": "Target del calcio ionizzato sistemico?",
+    "a": "Circa 1,0-1,2 mmol/L, secondo il protocollo. Dice se il paziente ha calcio sufficiente.",
+    "k": "n",
+    "src": "Guida 7.3"
+   },
+   {
+    "id": "b7-07",
+    "q": "Rapporto calcio totale/ionizzato: valore normale e soglia di allarme?",
+    "a": "Normale circa 2; ≥ 2,5 fa sospettare un accumulo di citrato (alcuni protocolli usano 2,25-2,4).",
+    "k": "n",
+    "src": "Guida 7.3"
+   },
+   {
+    "id": "b7-08",
+    "q": "Perché nell'accumulo di citrato il calcio totale sale?",
+    "a": "Il citrato libero lega il calcio: per mantenere un iCa normale si infonde più calcio, che resta come complesso citrato-calcio (contato nel totale, non nello ionizzato).",
+    "k": "c",
+    "src": "Guida 7.6"
+   },
+   {
+    "id": "b7-09",
+    "q": "Quali sono i quattro segni dell'accumulo di citrato?",
+    "a": "tCa/iCa ≥ 2,5 · iCa sistemico in calo nonostante più calcio · acidosi metabolica ad anion gap alto · lattato in aumento.",
+    "k": "c",
+    "src": "Guida 7.6"
+   },
+   {
+    "id": "b7-10",
+    "q": "Chi è a rischio di accumulo di citrato?",
+    "a": "Insufficienza epatica grave, shock con ipoperfusione e lattato alto, ipossiemia grave.",
+    "k": "c",
+    "p": "Sono controindicazioni relative: centri esperti usano il citrato con monitoraggio stretto.",
+    "src": "Guida 7.6"
+   },
+   {
+    "id": "b7-11",
+    "q": "Accumulo e sovraccarico di citrato: che differenza c'è?",
+    "a": "Sovraccarico: dose troppo alta per un metabolismo intatto → riduci la dose.\nAccumulo: il metabolismo non regge → riduci o sospendi, aumenta la clearance, tratta la causa, cambia anticoagulazione.",
+    "k": "c",
+    "src": "Guida 7.6"
+   },
+   {
+    "id": "b7-12",
+    "q": "Alcalosi metabolica in citrato: causa e azione?",
+    "a": "Troppo citrato metabolizzato, più il bicarbonato dei liquidi. Riduci il citrato o il bicarbonato dei liquidi e ricontrolla il rapporto citrato/Qb.",
+    "k": "c",
+    "src": "Guida 7.7"
+   },
+   {
+    "id": "b7-13",
+    "q": "Se cambi il Qb, che cosa succede alla dose di citrato?",
+    "a": "La dose è legata al flusso di sangue (mmol per litro di sangue): se cambia il Qb deve cambiare l'infusione di citrato.",
+    "k": "c",
+    "p": "Verifica sul Prismax se la macchina la adegua da sola.",
+    "v": true,
+    "src": "Guida 7.4"
+   },
+   {
+    "id": "b7-14",
+    "q": "Citrato trisodico 4% (≈ 136 mmol/L), Qb 150 mL/min, 3 mmol per litro di sangue: quanti mL/h?",
+    "a": "9 L/h × 3 = 27 mmol/h → 27 / 0,136 ≈ 200 mL/h.",
+    "k": "x",
+    "src": "Guida 7.4"
+   },
+   {
+    "id": "b7-15",
+    "q": "Stessa soluzione 4%, Qb 180 mL/min, 3 mmol/L: quanti mL/h?",
+    "a": "10,8 L/h × 3 = 32,4 mmol/h → 32,4 / 0,136 ≈ 238 mL/h.",
+    "k": "x",
+    "src": "Guida 7.12"
+   },
+   {
+    "id": "b7-17",
+    "q": "iCa post-filtro 0,50 (target 0,25-0,35), iCa sistemico 1,15. Che cosa fai?",
+    "a": "Il circuito è poco protetto: aumenta il citrato di uno step e ricontrolla dopo circa 1 h.",
+    "k": "s",
+    "src": "Guida 7.9"
+   },
+   {
+    "id": "b7-18",
+    "q": "iCa post-filtro 0,30, iCa sistemico 0,85, tCa/iCa 2,1. Che cosa fai?",
+    "a": "Circuito protetto, paziente ipocalcemico senza accumulo: aumenta l'infusione di calcio e ricontrolla dopo circa 1 h.",
+    "k": "s",
+    "src": "Guida 7.9"
+   },
+   {
+    "id": "b7-19",
+    "q": "Epatopatia e shock, lattato 8 in salita, pH 7,28, AG 22, calcio totale 2,9, iCa 0,95 con calcio già raddoppiato. Diagnosi e azione?",
+    "a": "tCa/iCa = 3,05: accumulo di citrato. Riduci o sospendi secondo protocollo, più dialisato, tratta l'ipoperfusione, cambia anticoagulazione se non migliora.",
+    "k": "s",
+    "src": "Guida 7.9"
+   },
+   {
+    "id": "b7-20",
+    "q": "Terzo giorno di citrato: pH 7,52, HCO₃⁻ 34, iCa 1,15, tCa/iCa 2,0. Quadro?",
+    "a": "Alcalosi metabolica senza accumulo: citrato (e bicarbonato dei liquidi) in eccesso. Riduci e ricontrolla.",
+    "k": "s",
+    "src": "Guida 7.9"
+   },
+   {
+    "id": "b7-21",
+    "q": "Quando ricontrolli dopo una modifica del citrato o del calcio?",
+    "a": "Dopo circa 1 ora.",
+    "k": "n",
+    "p": "Poi a intervalli regolari (per esempio ogni 4-6 h), con il calcio totale almeno una volta al giorno.",
+    "src": "Guida 7.3"
+   },
+   {
+    "id": "b7-22",
+    "q": "Quali altri elettroliti controlli in citrato, e perché?",
+    "a": "Sodio (carico del citrato trisodico), magnesio (chelato ed eliminato), fosfato (perso nell'effluente).",
+    "k": "c",
+    "src": "Guida 7.7"
+   },
+   {
+    "id": "b7-23",
+    "q": "Che cosa suggerisce lo studio L-CAT sul citrato nell'epatopatia?",
+    "a": "Con monitoraggio, il 96% dei circuiti era funzionante a 72 h e l'accumulo è stato raro (3 su 133) nella grave compromissione epatica.",
+    "k": "e",
+    "v": true,
+    "src": "Guida 7.6"
+   }
+  ]
+ },
+ {
+  "id": "l1912b",
+  "ordine": 7.5,
+  "titolo": "Lezione 19/12 · Citrato a lungo termine, emoperfusione, casi",
+  "target": "2027-01-15",
+  "cards": [
+   {
+    "id": "l1912b-01",
+    "q": "Schema Vantive del citrato, bicarbonato fuori dal bersaglio: che cosa propone?",
+    "a": "Bersaglio del bicarbonato 22-28 mmol/L.\nAcidosi senza segni di accumulo (calcio sistemico stabile, rapporto calcio totale/ionizzato buono): Qb + 10 mL/min oppure dialisato − 300 mL/h, per dare più citrato.\nAlcalosi: Qb − 10 mL/min oppure dialisato + 300 mL/h.",
+    "k": "n",
+    "p": "Alzare il Qb a citratemia fissa alza anche il PBP: entrano più mmol di citrato all'ora. Per la docente 28 è un bersaglio alto. Controlla la versione dello schema in uso in reparto.",
+    "v": true,
+    "src": "Lezione 19/12 (schema Vantive mostrato in aula)"
+   },
+   {
+    "id": "l1912b-02",
+    "q": "Calcio ionizzato post-filtro: parametro di sicurezza del paziente?",
+    "a": "No: dice quanto è anticoagulato il circuito. La sicurezza del paziente la dicono il calcio ionizzato sistemico, il rapporto calcio totale/ionizzato e l'emogas completo.",
+    "k": "c",
+    "p": "La docente lo trova quasi sempre nel range; lo schema Fresenius ne indica uno più stretto, ma per lei anche 0,40-0,45 coagula raramente (opinione).",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912b-03",
+    "q": "Prismax: il compenso del calcio non scende sotto una certa percentuale e la macchina suona. Perché, e che cosa fai?",
+    "a": "Con un compenso molto basso la siringa dovrebbe andare troppo lenta. Trucco della docente: usa calcio gluconato e dichiaralo alla macchina. Ha circa un terzo del calcio per mL rispetto al cloruro, quindi a parità di calcio la siringa va circa tre volte più veloce e si può scendere fino al 30-40%.",
+    "k": "c",
+    "p": "Il 100% non è una dose fissa: la macchina calcola la reinfusione dalla prescrizione (calcio perso con l'effluente). Cambiando sale, va sempre cambiata anche l'impostazione.",
+    "src": "Lezione 19/12; prontuario per i contenuti di calcio"
+   },
+   {
+    "id": "l1912b-04",
+    "q": "Dializzato cronico, citrato da 11 giorni: compenso già al 60%, calcio totale e ionizzato in salita (1,20-1,30), rapporto conservato, pH buono. È accumulo?",
+    "a": "No: rapporto normale, niente acidosi, niente bisogno crescente di calcio. Ipotesi della docente: allettamento prolungato (riassorbimento osseo), più un po' di iperparatiroidismo.",
+    "k": "s",
+    "src": "Lezione 19/12 (caso reale)"
+   },
+   {
+    "id": "l1912b-04b",
+    "q": "Stesso paziente (calcio in salita senza accumulo, compenso al 60%): che cosa fai?",
+    "a": "Riduci ancora il compenso, con il gluconato se la siringa suona. Un calcio ionizzato di 1,21-1,22 non è di per sé un pericolo.",
+    "k": "s",
+    "p": "Paradosso: nel tempo, in citrato, il bilancio del calcio è negativo, perché con l'effluente si perdono continuamente calcio-citrato e calcio ionizzato.",
+    "src": "Lezione 19/12 (caso reale)"
+   },
+   {
+    "id": "l1912b-05",
+    "q": "Emoperfusione per togliere bilirubina: quando ha senso?",
+    "a": "Come ponte: verso un trapianto di fegato vicino, verso una ripresa possibile, o dopo aver tolto la causa. Serve anche a evitare il danno renale da bilirubina (nefropatia colemica).",
+    "k": "c",
+    "d": "2027-02-06",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912b-05b",
+    "q": "Emoperfusione per la bilirubina senza prospettiva: perché è cosmetica?",
+    "a": "In un caso reale la bilirubina è scesa da circa 550 a 200 µmol/L ed è tornata a 500 in due giorni.",
+    "k": "c",
+    "d": "2027-02-06",
+    "p": "Nell'insufficienza epatica acuta (attesa di un fegato in 2-3 giorni) il CytoSorb è stato usato senza anticoagulante, perché INR e aPTT ratio (1,9) erano già al bersaglio; impostato per 24 ore, il filtro è durato circa 12; ripetuto due volte.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912b-06",
+    "q": "Uomo di 130 kg e 175 cm: peso ideale e peso corretto? Quale usi per la dose?",
+    "a": "Ideale (Devine): 0,9055 × 175 − 88 ≈ 70,5 kg.\nCorretto: 70,5 + 0,4 × (130 − 70,5) ≈ 94 kg.\nLa bozza KDIGO 2026 indica il peso corretto con BMI > 30, ma la scelta non è validata: la letteratura usa l'uno o l'altro. Nel sottopeso si usa il peso ideale.",
+    "k": "x",
+    "d": "2027-01-08",
+    "p": "Discussione in aula: uno studente preferiva il peso ideale; la docente concorda in teoria, ma la prossima volta userebbe il corretto. È un'area aperta, se ne riparla a febbraio con le linee guida.",
+    "src": "Lezione 19/12; bozza KDIGO 2026"
+   },
+   {
+    "id": "l1912b-07",
+    "q": "Paziente in ticagrelor o rivaroxaban da operare d'urgenza: che ruolo ha il CytoSorb?",
+    "a": "Ha marchio CE per togliere ticagrelor e rivaroxaban, ma si usa soprattutto in cardiochirurgia, inserito nella circolazione extracorporea durante l'intervento. Fuori dalla cardiochirurgia la docente non l'ha mai usato: la rimozione richiede ore e i tempi sono stretti.",
+    "k": "e",
+    "d": "2027-02-06",
+    "p": "Il dabigatran ha un antidoto (idarucizumab). Consiglio della docente: chiedete molto agli specialisti delle ditte sulla rimozione «selettiva», che le sembra poco plausibile.",
+    "v": true,
+    "src": "Registro STAR (cardiochirurgia); lezione 19/12"
+   },
+   {
+    "id": "l1912b-08",
+    "q": "Esame: 98 kg, sepsi, CVVHDF in citrato. Peso 90, ematocrito 35%, Qb 120, citratemia 2,5, dialisato 1200, post 500, UF 0. Quanto vale il PBP, l'effluente, e la dose efficace?",
+    "a": "PBP = 120 × 60 × 2,5 ÷ 18 = 1000 mL/h.\nEffluente = 1000 + 1200 + 500 = 2700 mL/h = 30 mL/kg/h.\nPlasma = 120 × 60 × 0,65 = 4680 mL/h; fattore di diluizione = 4680 ÷ 5680 ≈ 0,82 → circa 25 mL/kg/h efficaci.",
+    "k": "x",
+    "d": "2027-01-16",
+    "p": "In aula si è detto «diventa 28»: con la formula sul plasma è circa 25 (circa 26 anche usando il sangue intero). Più dialisato serve due volte: potassio e complessi calcio-citrato.",
+    "src": "Lezione 19/12 (caso d'esame), ricalcolato"
+   },
+   {
+    "id": "l1912b-09",
+    "q": "Davanti al foglio bianco: in che ordine costruisci una prescrizione CKRT?",
+    "a": "1) Anticoagulazione (e quindi le modalità che hai). 2) Peso su cui calcolare. 3) Effluente: mL/kg/h × peso. 4) Ripartizione: PBP dal Qb e dalla citratemia, poi dialisato e post. 5) Sacche. 6) Filtro. 7) UF netta. 8) Compenso del calcio.",
+    "k": "c",
+    "d": "2027-01-16",
+    "p": "Nel paziente settico instabile si parte con UF 0 e si rivaluta dopo alcune ore con i rianimatori (a Padova l'UF la gestiscono loro).",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912b-10",
+    "q": "La docente mette spesso una post-diluizione più alta dello schema (fino a 1000 mL/h anche con Qb 110-120). Perché, e con quale prezzo?",
+    "a": "Aggiunge clearance convettiva efficace, utile per molecole più grandi (per esempio la mioglobina nella rabdomiolisi) e per bilanciare la quota di PBP. Prezzo: la FF sale; in citrato la coagulazione preoccupa meno, ma la FF alta favorisce comunque il clogging.",
+    "k": "c",
+    "p": "È una scelta personale («faccio bene, faccio male non lo so»): lo schema della ditta pensa anche al funzionamento del circuito.",
+    "src": "Lezione 19/12"
+   },
+   {
+    "id": "l1912b-11",
+    "q": "Multifiltrate, CVVHD con citrato al 4%: citratemia di partenza e dialisato nello schema Fresenius?",
+    "a": "Citratemia di partenza 4. Dialisato circa un terzo del Qb (per esempio Qb 100 mL/min, dialisato 2000 mL/h = 33 mL/min): il rapporto che tiene il dialisato vicino alla saturazione.",
+    "k": "n",
+    "p": "Il monitor mostra un grafico pH/bicarbonato con una zona verde e suggerisce come correggere. A Padova lo si sta introducendo per le PIRRT.",
+    "v": true,
+    "src": "Lezione 19/12; schema Fresenius mostrato in aula"
+   },
+   {
+    "id": "l1912b-11b",
+    "q": "Schema Fresenius con citrato al 4%: che cosa fai nell'accumulo?",
+    "a": "Prima riduci la citratemia (accettando un post-filtro più alto) e il Qb; solo dopo sospendi.",
+    "k": "c",
+    "v": true,
+    "src": "Lezione 19/12; schema Fresenius mostrato in aula"
+   },
+   {
+    "id": "l1912b-12",
+    "q": "Caso d'esame, 90 kg: vuoi più dose per il potassio. Citratemia 3, Qb 120, dialisato 1500, post 500: PBP, effluente e dose efficace (ematocrito 35%)?",
+    "a": "PBP = 120 × 10 = 1200 mL/h (rapporto 1 a 10).\nEffluente = 1200 + 1500 + 500 = 3200 mL/h ≈ 36 mL/kg/h prescritti.\nFattore di diluizione = 4680 ÷ 5880 ≈ 0,80 → circa 28 mL/kg/h efficaci (contro circa 25 con citratemia 2,5 e dialisato 1200).",
+    "k": "x",
+    "d": "2027-01-16",
+    "p": "Proposta della docente: alzare il dialisato toglie anche più complessi calcio-citrato, cioè porta meno citrato al paziente, quasi come abbassare la citratemia. Per questo, con il dialisato alto, torna a citratemia 3 invece di sommare le due cose (secondo lei con 2,5 più dialisato alto il circuito rischia di coagulare).",
+    "src": "Lezione 19/12 (discussione del caso d'esame), ricalcolato"
+   },
+   {
+    "id": "l1912b-13",
+    "q": "Potassio 6,4 in un paziente con alte dosi di vasopressori: che dose dai all'inizio, e per quanto?",
+    "a": "Dose più alta (circa 35 mL/kg/h) per le prime 12 ore circa, finché il potassio torna in un range sicuro; poi riduci, perché la dose alta toglie anche gli antibiotici.",
+    "k": "s",
+    "d": "2027-01-16",
+    "p": "Con la sacca a potassio 2 scende più in fretta che con quella a 4.",
+    "src": "Lezione 19/12 (discussione)"
+   },
+   {
+    "id": "l1912b-13b",
+    "q": "Perché in CKRT il potassio si prevede peggio del sodio?",
+    "a": "Dipende dal pH: nell'acidosi grave il potassio esce continuamente dalle cellule, quindi conta correggere anche l'equilibrio acido-base.",
+    "k": "c",
+    "d": "2027-01-16",
+    "p": "Esistono formule predittive simili a quelle del sodio, ma il pH le rende meno affidabili.",
+    "src": "Lezione 19/12 (discussione)"
+   },
+   {
+    "id": "l1912b-14",
+    "q": "Sepsi con endotossina alta: polimixina B, oXiris e CKRT, come li combini?",
+    "a": "Prima la polimixina (Toraymyxin), poi una seconda seduta dopo circa 24 ore; nel frattempo la CKRT (per esempio CVVHDF standard in citrato), oppure in contemporanea. L'oXiris adsorbe molto LPS: per la docente è un'alternativa se non si vuole usare la polimixina, che costa migliaia di euro.",
+    "k": "c",
+    "d": "2027-02-06",
+    "p": "Mettere più post-diluizione (per esempio 800 invece di 500) per favorire l'adsorbimento dell'oXiris ha un razionale, ma la docente non sa dire quanto aumenti davvero l'adsorbimento: opinione, non evidenza.",
+    "src": "Lezione 19/12 (discussione)"
+   },
+   {
+    "id": "l1912b-15",
+    "q": "Stesso paziente (90 kg, ematocrito 35%), citrato impossibile e niente eparina. Qd 1000, pre 600, post 700: quanto vale la FF con Qb 120 e con Qb 180?",
+    "a": "Qb 120: plasma 4680 mL/h, FF = 1300 ÷ 5280 ≈ 25%.\nQb 180: plasma 7020 mL/h, FF = 1300 ÷ 7620 ≈ 17%.\nSenza citrato il Qb non è legato al PBP: portalo ad almeno 180 (200 se l'accesso regge), partendo un po' più basso all'attacco per l'emodinamica.",
+    "k": "x",
+    "d": "2027-01-16",
+    "p": "Effluente 2300 mL/h ≈ 26 mL/kg/h prescritti, circa 23-24 efficaci. Il Qb alto richiede un buon accesso: la docente vuole un femorale lungo (in aula «non sotto i 25 cm»; KDIGO 2012 indica 19-24 cm per la femorale).",
+    "src": "Lezione 19/12 (ultimo caso), ricalcolato; KDIGO 2012"
+   },
+   {
+    "id": "l1912b-16",
+    "q": "Proposta di uno studente: Qb 180, pre 400, post 800, dialisato 1500, UF 0 (90 kg, ematocrito 35%). Effluente, FF, dose efficace? Quanto spesso cambi la sacca del dialisato?",
+    "a": "Effluente 2700 mL/h = 30 mL/kg/h.\nFF = 1200 ÷ (7020 + 400) ≈ 16%; fattore di diluizione ≈ 0,95 → circa 28 mL/kg/h efficaci.\nDialisato 1500 mL/h con sacche da 5 L: un cambio ogni 3 ore e 20 minuti circa.",
+    "k": "x",
+    "d": "2027-01-16",
+    "p": "La docente: puntare sul dialisato all'inizio va bene, perché il bersaglio è il potassio; ma sulla Prismax ogni sacca da 5 L va cambiata spesso, e una quota convettiva minima (per esempio 300 di pre) cambia poco.",
+    "src": "Lezione 19/12 (ultimo caso), ricalcolato"
+   },
+   {
+    "id": "l1912b-17",
+    "q": "CKRT con rischio emorragico e citrato impossibile: quali tre strade?",
+    "a": "1) Nessun anticoagulante, cambiando il circuito circa ogni 24 ore. 2) Eparina a basse dosi controllando l'aPTT, se non c'è sanguinamento attivo: dipende dalla classe di rischio. 3) Eparina regionale con protamina dopo il filtro (alcuni centri; se ne parla il 29/1).",
+    "k": "c",
+    "d": "2027-01-29",
+    "p": "Non c'è una risposta giusta né in letteratura né dalla docente: decidono la risposta del paziente, la durata del filtro e il monitoraggio.",
+    "src": "Lezione 19/12 (ultimo caso)"
+   },
+   {
+    "id": "l1912b-17b",
+    "q": "Rischio emorragico e citrato impossibile: quale strada preferisce la docente, e con quale modalità?",
+    "a": "Nessun anticoagulante, cambiando il circuito circa ogni 24 ore (fanno così a Vicenza): la preferisce all'eparina. Con pochissima convezione si può fare direttamente una CVVHD.",
+    "k": "c",
+    "d": "2027-01-29",
+    "p": "Uno studente proponeva un filtro HCO per 12 ore.",
+    "src": "Lezione 19/12 (ultimo caso)"
+   }
+  ]
+ },
+ {
+  "id": "b6",
+  "ordine": 8,
+  "titolo": "Blocco 6 · Anticoagulazione",
+  "target": "2027-01-29",
+  "cards": [
+   {
+    "id": "b6-01",
+    "q": "Qual è il primo passo della coagulazione nel circuito?",
+    "a": "L'adsorbimento di proteine sulla superficie del polimero; poi adesione e attivazione piastrinica e generazione di trombina.",
+    "k": "c",
+    "src": "Guida 6.2"
+   },
+   {
+    "id": "b6-02",
+    "q": "Quali fattori del circuito favoriscono la coagulazione?",
+    "a": "FF alta, Qb basso o interrotto, accesso difettoso, ematocrito alto, stati protrombotici, fermi frequenti.",
+    "k": "c",
+    "src": "Guida 6.2"
+   },
+   {
+    "id": "b6-03",
+    "q": "Membrane idrofile e idrofobe: quale coagula di più?",
+    "a": "Le idrofobe: più adsorbimento proteico, più rischio. Le idrofile adsorbono meno e coagulano meno.",
+    "k": "c",
+    "src": "Guida 6.2"
+   },
+   {
+    "id": "b6-04",
+    "q": "Bozza 2026, Rec 5.5.1?",
+    "a": "Citrato regionale raccomandato rispetto all'eparina in CKRT, dove disponibile e senza controindicazioni (1B). Nel 2012 era 2B.",
+    "k": "e",
+    "src": "Guida 6.4"
+   },
+   {
+    "id": "b6-05",
+    "q": "Il citrato migliora la sopravvivenza rispetto all'eparina?",
+    "a": "No: il vantaggio è sulla durata del filtro e sui sanguinamenti.",
+    "k": "e",
+    "p": "RICH (JAMA 2020): filtri circa 47 h contro 26 h, mortalità a 90 giorni uguale. Cifre da ricontrollare.",
+    "v": true,
+    "src": "Guida 6.4"
+   },
+   {
+    "id": "b6-06",
+    "q": "Alternative se il citrato è controindicato o non disponibile (PP 5.5.1)?",
+    "a": "Eparina non frazionata, epoprostenol, nafamostat mesilato.",
+    "k": "c",
+    "src": "Guida 6.4"
+   },
+   {
+    "id": "b6-07",
+    "q": "HIT acuta con bisogno di anticoagulazione sistemica (PP 5.5.4)?",
+    "a": "Argatroban, bivalirudina o danaparoid. Stop a ogni eparina, anche nei lavaggi.",
+    "k": "c",
+    "src": "Guida 6.4"
+   },
+   {
+    "id": "b6-08",
+    "q": "HIT subacuta o remota, senza bisogno di anticoagulazione sistemica (PP 5.5.5)?",
+    "a": "Citrato regionale, preferito a eparina e ad altri anticoagulanti.",
+    "k": "c",
+    "src": "Guida 6.4"
+   },
+   {
+    "id": "b6-09",
+    "q": "Perché l'eparina a basso peso molecolare è problematica nell'AKI grave?",
+    "a": "Si accumula (eliminazione renale) e il suo effetto è meno prevedibile.",
+    "k": "c",
+    "v": true,
+    "src": "Guida 6.3"
+   },
+   {
+    "id": "b6-10",
+    "q": "Paziente già in anticoagulazione sistemica efficace: aggiungi qualcosa al circuito?",
+    "a": "Di solito no: il circuito è spesso già coperto. Se coagula, rivedi prima FF, accesso e diluizione.",
+    "k": "c",
+    "p": "PP 5.5.2: il citrato si può associare negli stati ipercoagulabili.",
+    "v": true,
+    "src": "Guida 6.5"
+   },
+   {
+    "id": "b6-11",
+    "q": "Come monitori l'eparina sistemica?",
+    "a": "aPTT (o ACT), piastrine ogni giorno (sorveglianza della HIT), segni di sanguinamento.",
+    "k": "c",
+    "src": "Guida 6.6"
+   },
+   {
+    "id": "b6-12",
+    "q": "Filtro che coagula: che cosa controlli prima di cambiare anticoagulante?",
+    "a": "Accesso (punta in atrio destro), FF < 25%, pre-diluizione, Qb adeguato e stabile, CVVHD/CVVHDF invece della sola CVVH, fermi evitabili.",
+    "k": "c",
+    "src": "Guida 6.7"
+   },
+   {
+    "id": "b6-13",
+    "q": "Post-cardiochirurgia, drenaggi attivi, piastrine 40.000/µL, INR 1,8, fegato normale. Quale anticoagulazione?",
+    "a": "Eparina sfavorita: citrato regionale, con monitoraggio del calcio ionizzato.",
+    "k": "s",
+    "src": "Guida 6.8"
+   },
+   {
+    "id": "b6-14",
+    "q": "Eparina da 7 giorni, piastrine scese del 60%, sospetta HIT. Che cosa fai?",
+    "a": "Stop a ogni eparina, anche nei lavaggi. Se non serve anticoagulazione sistemica: citrato (in fase acuta, valuta col protocollo). Se serve: argatroban, bivalirudina o danaparoid.",
+    "k": "s",
+    "src": "Guida 6.8"
+   },
+   {
+    "id": "b6-15",
+    "q": "Argatroban: via di eliminazione, e perché conta?",
+    "a": "Epatica: si può usare nell'AKI, con attenzione nell'epatopatia.",
+    "k": "c",
+    "src": "Guida 6.3"
+   }
+  ]
+ },
+ {
+  "id": "b8",
+  "ordine": 9,
+  "titolo": "Blocco 8 · Farmaci, nutrizione, elettroliti",
+  "target": "2027-01-30",
+  "cards": [
+   {
+    "id": "b8-01",
+    "q": "Come stimi la clearance di un farmaco in CKRT?",
+    "a": "CL ≈ Q effluente × S, dove S è circa la frazione libera (non legata alle proteine) per i farmaci non adsorbiti.",
+    "k": "n",
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-02",
+    "q": "Effluente 2000 mL/h: clearance di un farmaco con frazione libera 0,9 e di uno con 0,3?",
+    "a": "0,9 → 1800 mL/h = 30 mL/min\n0,3 → 600 mL/h = 10 mL/min",
+    "k": "x",
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-03",
+    "q": "Effluente 2400 mL/h, frazione libera 0,5: clearance in mL/min?",
+    "a": "1200 mL/h = 20 mL/min.",
+    "k": "x",
+    "src": "Guida 8.8"
+   },
+   {
+    "id": "b8-04",
+    "q": "Quali caratteristiche rendono un farmaco più rimosso dalla CKRT?",
+    "a": "Volume di distribuzione piccolo, legame proteico basso, idrofilia, peso molecolare piccolo-medio.",
+    "k": "c",
+    "p": "Le soglie del riassunto (Vd < 0,7 L/kg, legame < 80%) vanno verificate.",
+    "v": true,
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-05",
+    "q": "Da che cosa dipende la dose di carico?",
+    "a": "Dal volume di distribuzione, non dalla funzione renale: va data piena, spesso aumentata in sepsi.",
+    "k": "c",
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-06",
+    "q": "«CKRT = insufficienza renale, quindi riduco l'antibiotico»: perché è sbagliato nei primi giorni?",
+    "a": "La CKRT rimuove il farmaco e in sepsi il Vd è aumentato: il rischio è il sottodosaggio. Non ridurre nelle prime 24-48 h.",
+    "k": "c",
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-07",
+    "q": "Per quali farmaci serve il monitoraggio dei livelli (TDM)?",
+    "a": "Vancomicina (AUC), aminoglicosidi, inibitori della calcineurina, digossina: indice terapeutico stretto.",
+    "k": "c",
+    "v": true,
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-08",
+    "q": "Beta-lattamici in CKRT: che cosa conta di più?",
+    "a": "Il tempo sopra la MIC: l'intervallo (o l'infusione prolungata) conta più della singola dose.",
+    "k": "c",
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-09",
+    "q": "Puoi usare le equazioni di eGFR per dosare i farmaci durante un'AKI?",
+    "a": "No: valgono in stato stazionario. Usa la tendenza di creatinina e diuresi, e i livelli quando ci sono.",
+    "k": "c",
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-10",
+    "q": "Quando devi ripensare la dose dei farmaci?",
+    "a": "A ogni cambio: effluente modificato, passaggio a IHD, sospensione (dopo lo stop i livelli salgono).",
+    "k": "c",
+    "src": "Guida 8.2"
+   },
+   {
+    "id": "b8-11",
+    "q": "Proteine ed energia nell'AKI in terapia sostitutiva (KDIGO 2012)?",
+    "a": "Proteine 1,0-1,5 g/kg/die, fino a 1,7 se ipercatabolico. Energia 20-30 kcal/kg/die.",
+    "k": "n",
+    "src": "Guida 8.3"
+   },
+   {
+    "id": "b8-12",
+    "q": "Bozza 2026, PP 3.9.1 e 3.9.2 sulla nutrizione?",
+    "a": "Via enterale preferita (3.9.1). Non restringere le proteine per prevenire o ritardare la dialisi (3.9.2).",
+    "k": "c",
+    "src": "Guida 8.3"
+   },
+   {
+    "id": "b8-13",
+    "q": "Che cosa perde la CKRT oltre a urea e potassio?",
+    "a": "Aminoacidi, vitamine idrosolubili (tiamina, folato, vitamina C), oligoelementi (selenio, zinco, rame), fosfato, magnesio.",
+    "k": "c",
+    "src": "Guida 8.3"
+   },
+   {
+    "id": "b8-14",
+    "q": "Qual è la regola generale degli elettroliti in CKRT?",
+    "a": "Il siero tende alla composizione del liquido: senza fosfato il fosfato scende, senza potassio il potassio scende.",
+    "k": "c",
+    "src": "Guida 8.4"
+   },
+   {
+    "id": "b8-15",
+    "q": "Ipofosfatemia in CKRT: perché conta e che cosa fai?",
+    "a": "Debolezza muscolare e svezzamento difficile dal ventilatore. Reintegra e usa liquidi con fosfato (PP 5.7.4).",
+    "k": "c",
+    "src": "Guida 8.4"
+   },
+   {
+    "id": "b8-16",
+    "q": "Iponatriemia grave e CKRT: qual è il rischio?",
+    "a": "Una correzione troppo rapida: il sodio sierico va verso quello del liquido. Limita la velocità con liquidi a sodio adeguato.",
+    "k": "c",
+    "src": "Guida 8.4"
+   }
+  ]
+ },
+ {
+  "id": "tox",
+  "ordine": 9.5,
+  "titolo": "Farmaci e tossici · intossicazioni",
+  "target": "2027-01-30",
+  "cards": [
+   {
+    "id": "tox-01",
+    "q": "Quali quattro domande decidono se la dialisi toglie un tossico?",
+    "a": "1) È piccolo? Quasi sempre sì. 2) Legame proteico sotto l'80%? 3) Volume di distribuzione sotto 1–2 L/kg? 4) La clearance dell'organismo è bassa (sotto circa 200 mL/min)?",
+    "k": "c",
+    "p": "Di solito il limite non è la taglia: è il legame o il volume di distribuzione.",
+    "src": "Ghannoum e Roberts, CJASN 2023; King et al., CJASN 2019"
+   },
+   {
+    "id": "tox-02",
+    "q": "Perché il salicilato diventa più dializzabile in overdose?",
+    "a": "Il legame alle proteine si satura: circa 90% a dosi terapeutiche, circa 30% in overdose. Più frazione libera, più ne passa dal filtro.",
+    "k": "c",
+    "p": "Succede anche col valproato: legame 80–90%, che scende a concentrazioni alte.",
+    "src": "Int J Nephrol 2016"
+   },
+   {
+    "id": "tox-03",
+    "q": "Intossicazione da amitriptilina: perché la dialisi non serve?",
+    "a": "Volume di distribuzione circa 19 L/kg e legame 95%: nel plasma ce n'è pochissima, e quasi tutta legata.",
+    "k": "c",
+    "p": "Per lo stesso motivo non servono per calcio-antagonisti, clorochina e colchicina (Vd 5–8 L/kg).",
+    "src": "King et al., CJASN 2019; Ghannoum e Roberts, CJASN 2023"
+   },
+   {
+    "id": "tox-04",
+    "q": "Intossicazione da litio: quando EXTRIP raccomanda la depurazione?",
+    "a": "Li > 4,0 mEq/L con funzione renale ridotta, oppure coscienza ridotta, convulsioni o aritmie gravi a qualunque livello. Suggerita se Li > 5,0 mEq/L, confusione importante, o più di 36 ore per scendere sotto 1,0.",
+    "k": "c",
+    "p": "HD preferita, CKRT alternativa accettabile; dopo l'HD valuta la CKRT per il rebound. Continua fino al miglioramento clinico o a Li < 1,0.",
+    "src": "Decker et al., EXTRIP, CJASN 2015"
+   },
+   {
+    "id": "tox-05",
+    "q": "In un'intossicazione: HD intermittente o CKRT?",
+    "a": "HD intermittente nella maggior parte dei casi, perché è la più efficiente. CKRT se l'HD non è disponibile o il paziente non la tollera; riduce il rebound dai tessuti.",
+    "k": "c",
+    "src": "Ghannoum e Roberts, CJASN 2023"
+   },
+   {
+    "id": "tox-06",
+    "q": "Che cosa succede agli antidoti durante la dialisi?",
+    "a": "La dialisi toglie anche loro: N-acetilcisteina almeno raddoppiata durante l'HD; fomepizolo ed etanolo da aggiustare; nel metanolo l'acido folico continua.",
+    "k": "c",
+    "src": "Ghannoum e Roberts, CJASN 2023"
+   },
+   {
+    "id": "tox-07",
+    "q": "Intossicazione da metformina: quando la dialisi?",
+    "a": "Acidemia grave o lattato > 20 mmol/L; considerala anche più in basso se c'è insufficienza d'organo. HD preferita.",
+    "k": "c",
+    "p": "Il rene è la via di uscita principale: conta anche ripristinare il volume.",
+    "v": true,
+    "src": "King et al., CJASN 2019 (sintesi EXTRIP)"
+   },
+   {
+    "id": "tox-08",
+    "q": "In CKRT il tipo di filtro cambia la rimozione di un farmaco?",
+    "a": "Poco: quasi tutti i farmaci sono molto più piccoli del cut-off. Contano effluente, frazione libera e fattore di diluizione: clearance ≈ effluente × frazione libera × FD.",
+    "k": "c",
+    "p": "Eccezioni: adsorbimento sulle membrane in poliacrilonitrile (amikacina, levofloxacina, echinocandine), che si satura; un filtro vecchio toglie meno.",
+    "src": "Revisioni sul dosaggio in CKRT (PMC6658763, PMC9467945, PMC3064935)"
+   }
+  ]
+ },
+ {
+  "id": "b10",
+  "ordine": 10,
+  "titolo": "Blocco 10 · Sospensione, outcome, emoadsorbimento",
+  "target": "2027-02-05",
+  "cards": [
+   {
+    "id": "b10-01",
+    "q": "PP 5.9.3: quali predittori di sospensione riuscita?",
+    "a": "Diuresi > 450 mL/24 h senza diuretici, oppure > 2300 mL/24 h con diuretici, con clearance della creatinina su 2 h ≥ 23 mL/min.",
+    "k": "n",
+    "src": "Guida 10.2"
+   },
+   {
+    "id": "b10-02",
+    "q": "I criteri del PP 5.9.3 sono obblighi?",
+    "a": "No, sono predittori: non esiste un criterio validato per decidere la sospensione.",
+    "k": "c",
+    "src": "Guida 10.2"
+   },
+   {
+    "id": "b10-03",
+    "q": "I diuretici favoriscono il recupero renale (PP 5.9.4)?",
+    "a": "Non è dimostrato: aiutano diuresi e bilancio, ma non accelerano la risoluzione dell'AKI.",
+    "k": "c",
+    "src": "Guida 10.2"
+   },
+   {
+    "id": "b10-04",
+    "q": "Uchino e Boyer: soglie di diuresi per uno stop riuscito?",
+    "a": "Uchino: circa 400 mL/24 h senza diuretici. Boyer: > 400 mL/die senza diuretici o > 2 L/die con diuretici.",
+    "k": "e",
+    "src": "Guida 3.9"
+   },
+   {
+    "id": "b10-05",
+    "q": "La tua tesi: rapporto diuresi/dose di diuretico, quali soglie?",
+    "a": "0,15 mL/mg a 7 giorni (AUC 0,874) e 0,08 mL/mg a 28 giorni (AUC 0,741).",
+    "k": "n",
+    "src": "Tesi"
+   },
+   {
+    "id": "b10-06",
+    "q": "La tua tesi: UF netta nelle 24 h prima dello stop?",
+    "a": "500 contro 1500 mL/24 h a favore degli indipendenti a 7 giorni: meglio fermare con UF netta vicina a zero.",
+    "k": "n",
+    "src": "Tesi"
+   },
+   {
+    "id": "b10-07",
+    "q": "La tua tesi: predittore più forte a 28 giorni?",
+    "a": "La funzione renale basale (creatinina basale).",
+    "k": "c",
+    "src": "Tesi"
+   },
+   {
+    "id": "b10-08",
+    "q": "La tua tesi: quanto restare in setting intensivo dopo lo stop, e perché?",
+    "a": "48-72 h: creatinina, urea e bicarbonato a T1-T2 sono i dati più informativi.",
+    "k": "c",
+    "src": "Tesi"
+   },
+   {
+    "id": "b10-09",
+    "q": "Checklist di sospensione in otto punti?",
+    "a": "Indicazione risolta · diuresi in ripresa · bilancio quasi neutro · diuretico se utile · farmaci ricalcolati · decisione sull'accesso · monitoraggio 48-72 h · criteri di ripresa.",
+    "k": "c",
+    "src": "Guida 10.4"
+   },
+   {
+    "id": "b10-10",
+    "q": "Follow-up dopo AKI secondo la bozza 2026?",
+    "a": "Follow-up coordinato (Rec 6.1.1) e valutazione di funzione renale e albuminuria a 3 mesi (PP 6.3.1).",
+    "k": "c",
+    "v": true,
+    "src": "Guida 10.5"
+   },
+   {
+    "id": "b10-11",
+    "q": "Emoadsorbimento: principio?",
+    "a": "Cartucce o membrane che legano molecole (citochine, endotossina, mediatori) per adsorbimento; si inseriscono nel circuito di CKRT o ECMO.",
+    "k": "c",
+    "src": "Guida 10.6"
+   },
+   {
+    "id": "b10-12",
+    "q": "CytoSorb: che cosa mostrano le meta-analisi di RCT sulla mortalità?",
+    "a": "Nessun effetto, anche nella sepsi.",
+    "k": "e",
+    "v": true,
+    "src": "Guida 10.6"
+   },
+   {
+    "id": "b10-13",
+    "q": "EUPHRATES: chi ha incluso, che cosa ha fatto, che cosa ha trovato?",
+    "a": "450 pazienti con EAA ≥ 0,60: due sedute di polimixina B di 90-120 minuti entro 24 ore. Nessuna riduzione della mortalità a 28 giorni.",
+    "k": "e",
+    "p": "La selezione per livello di endotossina e gravità è il punto: non è una terapia per tutti gli shock settici.",
+    "src": "EUPHRATES, JAMA 2018"
+   },
+   {
+    "id": "b10-13b",
+    "q": "TIGRIS: chi ha incluso e che cosa ha trovato?",
+    "a": "157 pazienti con EAA 0,60-0,89 e insufficienza multiorgano (MODS > 9), disegno bayesiano: mortalità 39% contro 45%, probabilità a posteriori di beneficio 95%.",
+    "k": "e",
+    "p": "Beneficio in un sottogruppo selezionato, non in tutti gli shock settici.",
+    "v": true,
+    "src": "TIGRIS 2025; lezione 19/12"
+   },
+   {
+    "id": "b10-14",
+    "q": "Perché l'RCT di emoadsorbimento nell'HD cronica (PPT) non vale per il critico?",
+    "a": "Popolazione, obiettivo e tecnica diversi (dialisi cronica, eventi a lungo termine): non si trasferisce all'AKI in CKRT.",
+    "k": "c",
+    "src": "Guida 10.6"
+   },
+   {
+    "id": "b10-15",
+    "q": "Rischi pratici dell'emoadsorbimento?",
+    "a": "Adsorbe anche farmaci (antibiotici); più complessità e costi; ipotensione e perdita di dose se il circuito si ferma.",
+    "k": "c",
+    "src": "Guida 10.6"
+   },
+   {
+    "id": "b10-16",
+    "q": "Sesto giorno: diuresi 600 mL/24 h senza diuretici, UF netta ~0, K 4,2, HCO₃⁻ 24. Fermi?",
+    "a": "Candidato alla sospensione: supera 450 mL/24 h. Se possibile misura la clearance della creatinina su 2 h, poi monitoraggio stretto per 48-72 h.",
+    "k": "s",
+    "src": "Guida 10.8"
+   },
+   {
+    "id": "b10-17",
+    "q": "Dopo lo stop la creatinina sale di ~80 µmol/L in 24 h e il bicarbonato scende. Come lo leggi?",
+    "a": "Nella tua tesi è tipico di chi non resta indipendente a 7 giorni: cerca sovraccarico, iperkaliemia, acidosi e valuta la ripresa.",
+    "k": "s",
+    "src": "Guida 10.8"
+   }
+  ]
+ },
+ {
+  "id": "l1211",
+  "cards": [
+   {
+    "a": "Una cartuccia di emoadsorbimento (per esempio CytoSorb o Toraymyxin) messa in serie nel circuito CKRT, insieme al filtro (ST-150, oXiris o Septex).",
+    "id": "l1211-01",
+    "k": "c",
+    "p": "La CKRT sostituisce il rene; la cartuccia aggiunge una rimozione per adsorbimento.",
+    "q": "Che cos'è un «trattamento combinato» in CKRT?",
+    "src": "Slide 11/12"
+   },
+   {
+    "a": "Tre strati: AN69 (carica negativa, adsorbe citochine), PEI (polietilenimina, carica positiva, adsorbe endotossina), eparina innestata (meno trombogenica).",
+    "id": "l1211-02",
+    "k": "c",
+    "p": "È l'unico filtro che fa CKRT e adsorbe sia citochine sia endotossina.",
+    "q": "oXiris: com'è fatta la membrana e che cosa adsorbe?",
+    "src": "Slide 11/12 + review De Rosa 2025"
+   },
+   {
+    "a": "Entrambi sono AN69. L'ST-150 (AN69ST) ha un rivestimento di PEI che migliora la biocompatibilità; l'oXiris ha più PEI ed eparina innestata, e così adsorbe anche l'endotossina.",
+    "id": "l1211-03",
+    "k": "c",
+    "q": "ST-150 e oXiris: che cosa hanno in comune e che cosa li distingue?",
+    "src": "Review oXiris (PMC9695587)"
+   },
+   {
+    "a": "Una membrana ad alto cut-off: lascia passare molecole medio-grandi (citochine, mioglobina di circa 17,8 kDa nella rabdomiolisi). Il prezzo è la perdita di albumina.",
+    "id": "l1211-04",
+    "k": "c",
+    "q": "Septex: che tipo di membrana è, e che prezzo ha?",
+    "src": "Slide 11/12 + studi HCO"
+   },
+   {
+    "a": "Microsfere di polistirene-divinilbenzene che adsorbono per affinità idrofobica molecole fino a circa 60 kDa: citochine, mioglobina, bilirubina, anche farmaci come ticagrelor e rivaroxaban.",
+    "id": "l1211-05",
+    "k": "c",
+    "p": "Quasi nessuna rimozione di endotossina.",
+    "q": "CytoSorb: come funziona e che cosa toglie?",
+    "src": "Guida CytoSorb + review 2025"
+   },
+   {
+    "a": "In serie, prima o dopo il filtro (prima del filtro si consiglia la pre-diluizione). Si satura: al massimo 24 h per cartuccia; nello schema autorizzato dall'FDA (uso d'emergenza COVID-19) si cambia ogni 12 h il primo giorno, poi ogni 24 h.",
+    "id": "l1211-06",
+    "k": "n",
+    "q": "CytoSorb in CKRT: dove si mette e quanto dura la cartuccia?",
+    "src": "Guida CytoSorb; FDA"
+   },
+   {
+    "a": "Polimixina B fissata su fibre di polistirene: lega l'endotossina dei Gram-negativi. Emoperfusione diretta, di solito sessioni di 2 h per 2 giorni consecutivi.",
+    "id": "l1211-07",
+    "k": "n",
+    "q": "Toraymyxin: che cos'è e come si usa?",
+    "src": "Slide 11/12 + trial PMX"
+   },
+   {
+    "a": "Toraymyxin il più rapido (clearance di adsorbimento circa 20 mL/min nei primi 30 min), oXiris intermedio (circa 8 mL/min), CytoSorb quasi nulla (circa 1 mL/min).",
+    "id": "l1211-08",
+    "k": "e",
+    "p": "Meccanismi diversi: oXiris lega soprattutto per carica, CytoSorb per affinità idrofobica.",
+    "q": "In vitro, quale dispositivo toglie più in fretta l'endotossina, e quale quasi nulla?",
+    "src": "Malard 2018 (PMC5935601)"
+   },
+   {
+    "a": "Rimozione di farmaci (antibiotici: rivedi dosi e livelli), coagulazione del circuito, piastrine: CytoSorb è controindicato sotto 20.000/µL.",
+    "id": "l1211-10",
+    "k": "c",
+    "q": "Cartucce adsorbenti in CKRT: quali rischi pratici controlli?",
+    "src": "FDA; Guida 10.6"
+   }
+  ],
+  "ordine": 10.5,
+  "target": "2027-02-06",
+  "titolo": "Trattamenti combinati · CytoSorb e Toraymyxin"
+ },
+ {
+  "id": "b9",
+  "ordine": 11,
+  "titolo": "Blocco 9 · Allarmi e complicanze",
+  "target": "2027-02-19",
+  "cards": [
+   {
+    "id": "b9-01",
+    "q": "Le quattro pressioni del circuito, e il loro segno?",
+    "a": "Accesso (prima della pompa, negativa) · filtro (prima del filtro, positiva) · ritorno (dopo il filtro, positiva) · effluente.",
+    "k": "c",
+    "src": "Guida 9.3"
+   },
+   {
+    "id": "b9-02",
+    "q": "Formula della TMP?",
+    "a": "TMP = (P filtro + P ritorno) / 2 − P effluente.",
+    "k": "n",
+    "src": "Guida 9.3"
+   },
+   {
+    "id": "b9-03",
+    "q": "ΔP del filtro: formula e significato se sale?",
+    "a": "ΔP = P filtro − P ritorno. Se sale, il filtro si sta intasando o coagulando.",
+    "k": "n",
+    "src": "Guida 9.3"
+   },
+   {
+    "id": "b9-04",
+    "q": "TMP alta con pressione di ritorno normale, oppure alta: dove sta il problema?",
+    "a": "Ritorno normale: nel filtro. Ritorno alto: sul lato ritorno (o nel filtro).",
+    "k": "c",
+    "src": "Guida 9.3"
+   },
+   {
+    "id": "b9-05",
+    "q": "Pressione di accesso troppo negativa: quali cause?",
+    "a": "Linea piegata o clampata, catetere contro la parete o malposizionato, lume trombosato, ipovolemia, Qb troppo alto per quel catetere.",
+    "k": "c",
+    "src": "Guida 9.4"
+   },
+   {
+    "id": "b9-06",
+    "q": "Pressione di accesso troppo negativa: quali azioni, in ordine?",
+    "a": "Controlla linee e clamp → cambia posizione al paziente → flussa e aspira → inverti i lumi → riduci il Qb → se c'è ipovolemia, ferma l'UF.",
+    "k": "c",
+    "src": "Guida 9.4"
+   },
+   {
+    "id": "b9-07",
+    "q": "Pressione di ritorno troppo alta: cause e azioni?",
+    "a": "Linea piegata, coagulo nel lume di ritorno o nella camera venosa, pressione venosa centrale alta. Controlla, ispeziona, inverti i lumi; se la camera è coagulata, cambia circuito.",
+    "k": "c",
+    "src": "Guida 9.4"
+   },
+   {
+    "id": "b9-08",
+    "q": "Filtro che dura meno di 12 h: che cosa fai oltre a cambiarlo?",
+    "a": "Rivedi anticoagulazione, Qb, FF, diluizione e catetere.",
+    "k": "c",
+    "p": "Durata abituale: 24-72 h.",
+    "src": "Guida 9.4"
+   },
+   {
+    "id": "b9-09",
+    "q": "Allarme aria: che cosa fai?",
+    "a": "Ferma la pompa, clampa, non scavalcare l'allarme, rimuovi l'aria secondo protocollo, controlla il paziente.",
+    "k": "c",
+    "src": "Guida 9.4"
+   },
+   {
+    "id": "b9-10",
+    "q": "Embolia gassosa: trattamento?",
+    "a": "Ossigeno ad alto flusso, decubito laterale sinistro in Trendelenburg (posizione di Durant), compressioni se serve, aspirazione da catetere in atrio destro.",
+    "k": "c",
+    "src": "Guida 9.5"
+   },
+   {
+    "id": "b9-11",
+    "q": "Da dove entra più facilmente l'aria?",
+    "a": "Dal lato a pressione negativa (accesso), da connessioni allentate o danneggiate; oppure con priming incompleto o sacca vuota.",
+    "k": "c",
+    "src": "Guida 9.5"
+   },
+   {
+    "id": "b9-12",
+    "q": "Ipotensione al collegamento: possibili cause in CKRT?",
+    "a": "Volume extracorporeo e priming, UF netta oltre il refilling, reazione al filtro, cause del paziente (sanguinamento, sepsi, aritmia).",
+    "k": "c",
+    "src": "Guida 9.5"
+   },
+   {
+    "id": "b9-13",
+    "q": "Ipotensione in CKRT: prima azione, e che cosa non fare?",
+    "a": "Riduci o ferma l'UF netta e tratta l'ipotensione. Mai alzare l'UF per «togliere il sovraccarico» con la pressione bassa.",
+    "k": "c",
+    "src": "Guida 9.5"
+   },
+   {
+    "id": "b9-14",
+    "q": "Reazione al filtro di tipo A?",
+    "a": "Precoce (entro 20-30 min), mediata da IgE: prurito, orticaria, broncospasmo, ipotensione fino all'arresto. Stop senza restituire il sangue; adrenalina, liquidi, steroidi, antistaminici.",
+    "k": "c",
+    "src": "Guida 9.5"
+   },
+   {
+    "id": "b9-15",
+    "q": "Reazione al filtro di tipo B?",
+    "a": "Più tardiva, mediata dal complemento, con sintomi lievi (dolore toracico e lombare).",
+    "k": "c",
+    "src": "Guida 9.5"
+   },
+   {
+    "id": "b9-16",
+    "q": "Sindrome da disequilibrio: meccanismo, e perché la CKRT la riduce?",
+    "a": "Calo rapido dell'urea plasmatica: l'acqua entra nei neuroni e dà edema cerebrale. La CKRT abbassa l'urea lentamente.",
+    "k": "c",
+    "src": "Guida 9.5"
+   },
+   {
+    "id": "b9-17",
+    "q": "Allarme di bilancio: cause tipiche?",
+    "a": "Sacche toccate o appoggiate, sacca vuota, linea piegata, bilancia non azzerata.",
+    "k": "c",
+    "src": "Guida 9.4"
+   },
+   {
+    "id": "b9-18",
+    "q": "Dopo 14 h filtro scuro, ΔP e TMP in salita; Qb 120, ematocrito 35%, solo post 2000 mL/h. Lettura e azioni?",
+    "a": "Filtro che coagula con FF circa 45%. Pianifica il cambio, sposta sostituzione in pre, alza il Qb se l'accesso lo consente, rivedi l'anticoagulazione.",
+    "k": "s",
+    "src": "Guida 9.8"
+   },
+   {
+    "id": "b9-19",
+    "q": "In citrato: iCa post-filtro 0,90 e filtro coagulato in 3 h. Che cosa controlli prima di aumentare il citrato?",
+    "a": "Che nessuna sacca pre-filtro o di dialisato contenga calcio e che la pompa del citrato funzioni.",
+    "k": "s",
+    "src": "Guida 9.8"
+   }
+  ]
+ }
+]

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Ripasso CKRT · Master DEAC</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f2533">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ripasso CKRT">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><h1>Ripasso CKRT <span>· Master DEAC</span></h1></div>
+  <nav aria-label="Sezioni"><a href="#oggi">Oggi</a><a href="#piano">Piano</a><a href="#progressi">Progressi</a><a href="#allenamento">Allenamento</a><a href="#scala">Scala</a><a href="#farmaci">Farmaci</a></nav>
+</div></header>
+
+<main>
+<section id="v-oggi">
+  <div class="strip"><div class="wrap" id="strip">
+    <div class="rd"><small id="lRip">Ripassi</small><b id="sRip">–</b></div>
+    <div class="rd"><small>Nuove oggi</small><b id="sNew">–</b></div>
+    <div class="rd lz"><small>Prossima lezione</small><span id="sLez">–</span></div>
+    <p class="hint" id="sHint" hidden></p>
+  </div></div>
+  <div class="wrap" id="stage"><p class="msg">Carico le carte…</p></div>
+</section>
+
+<section id="v-piano" hidden><div class="wrap" id="piano"><p class="msg">Carico il piano…</p></div></section>
+
+<section id="v-progressi" hidden><div class="wrap" id="prog"><p class="msg">Carico i progressi…</p></div></section>
+
+<section id="v-allenamento" hidden><div class="wrap" id="allen"><p class="msg">Carico i mazzi…</p></div></section>
+<section id="v-scala" hidden><div class="wrap scala-w"><p class="intro small mut">Lo schema da fissare: dove sta ogni molecola e quale tecnica arriva a toglierla. Le carte del mazzo «Scala delle molecole» ti interrogano su questa immagine.</p>
+<svg class="sc" viewBox="0 0 400 1125" width="100%" role="img" xmlns="http://www.w3.org/2000/svg" aria-labelledby="sc-t sc-d" style="max-width:400px;display:block;margin:0 auto">
+<title id="sc-t">Scala dei pesi molecolari delle sostanze da rimuovere</title>
+<desc id="sc-d">Scala logaritmica da 10 dalton a 1000 kilodalton con le molecole piccole, medie e grandi, e per ogni tecnica (diffusione, convezione con filtro ad alto flusso, alto cut-off, adsorbimento, plasmaferesi) la fascia di pesi che rimuove bene o poco.</desc>
+<defs><marker id="sc-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--red,#c8102e)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<text class="ttl" x="12" y="42">Quanto pesano le molecole</text>
+<text class="sub" x="12" y="66">Scala logaritmica · chi le toglie in CKRT</text>
+<rect class="z1" x="6" y="602.0" width="226" height="248.0" rx="6"/>
+<rect class="z2" x="6" y="300.5" width="226" height="301.4" rx="6"/>
+<rect class="z3" x="6" y="120.0" width="226" height="180.5" rx="6"/>
+<line class="sub2" x1="6" x2="70" y1="386.3" y2="386.3"/>
+<line class="sub2" x1="6" x2="70" y1="353.9" y2="353.9"/>
+<text class="zl zt1" x="12" y="622.0">Piccole</text>
+<text class="zs" x="12" y="638.0">&lt; 0,5 kDa</text>
+<text class="zl zt2" x="12" y="488.3">Medie</text>
+<text class="zs" x="12" y="504.3">0,5–58</text>
+<text class="zs" x="12" y="519.3">kDa</text>
+<text class="zl zt3" x="12" y="178.1">Grandi</text>
+<text class="zs" x="12" y="194.1">&gt; 58 kDa</text>
+<line class="grid" x1="70" x2="398" y1="850.0" y2="850.0"/>
+<text class="ax" x="62" y="854.0" text-anchor="end">10 Da</text>
+<line class="grid" x1="70" x2="398" y1="704.0" y2="704.0"/>
+<text class="ax" x="62" y="708.0" text-anchor="end">100 Da</text>
+<line class="grid" x1="70" x2="398" y1="558.0" y2="558.0"/>
+<text class="ax" x="62" y="562.0" text-anchor="end">1 kDa</text>
+<line class="grid" x1="70" x2="398" y1="412.0" y2="412.0"/>
+<text class="ax" x="62" y="416.0" text-anchor="end">10 kDa</text>
+<line class="grid" x1="70" x2="398" y1="266.0" y2="266.0"/>
+<text class="ax" x="62" y="270.0" text-anchor="end">100 kDa</text>
+<line class="grid" x1="70" x2="398" y1="120.0" y2="120.0"/>
+<text class="ax" x="62" y="124.0" text-anchor="end">1000 kDa</text>
+<line class="tick" x1="70" x2="70" y1="120" y2="850"/>
+<line class="cyt" x1="70" x2="70" y1="351.4" y2="426.1"/>
+<line class="tick" x1="70" x2="77" y1="763.7" y2="763.7"/>
+<path class="lead" d="M77 763.7 C84 763.7 84 773.6 92 773.6"/>
+<text class="nm" x="96" y="777.6">Potassio</text>
+<text class="vl" x="96" y="791.6">39 Da</text>
+<line class="tick" x1="70" x2="77" y1="736.4" y2="736.4"/>
+<path class="lead" d="M77 736.4 C84 736.4 84 743.3 92 743.3"/>
+<text class="nm" x="96" y="747.3">Urea</text>
+<text class="vl" x="96" y="761.3">60 Da</text>
+<line class="tick" x1="70" x2="77" y1="706.6" y2="706.6"/>
+<path class="lead" d="M77 706.6 C84 706.6 84 713.2 92 713.2"/>
+<text class="nm" x="96" y="717.2">Fosfato</text>
+<text class="vl" x="96" y="731.2">96 Da</text>
+<line class="tick" x1="70" x2="77" y1="696.3" y2="696.3"/>
+<path class="lead" d="M77 696.3 C84 696.3 84 683.4 92 683.4"/>
+<text class="nm" x="96" y="687.4">Creatinina</text>
+<text class="vl" x="96" y="701.4">113 Da</text>
+<line class="tick" x1="70" x2="77" y1="663.6" y2="663.6"/>
+<path class="lead" d="M77 663.6 C84 663.6 84 653.0 92 653.0"/>
+<text class="nm" x="96" y="657.0">Citrato</text>
+<text class="vl" x="96" y="671.0">189 Da</text>
+<line class="tick" x1="70" x2="77" y1="656.1" y2="656.1"/>
+<path class="lead" d="M77 656.1 C84 656.1 84 614.2 92 614.2"/>
+<text class="nm" x="96" y="610.2">Indossil-solfato</text>
+<text class="vl" x="96" y="624.2">213 Da</text>
+<text class="pb" x="96" y="638.2">legato all’albumina</text>
+<line class="tick" x1="70" x2="77" y1="534.5" y2="534.5"/>
+<path class="lead" d="M77 534.5 C84 534.5 84 527.5 92 527.5"/>
+<text class="nm" x="96" y="531.5">Vancomicina</text>
+<text class="vl" x="96" y="545.5">1,45 kDa</text>
+<line class="tick" x1="70" x2="77" y1="415.3" y2="415.3"/>
+<path class="lead" d="M77 415.3 C84 415.3 84 454.7 92 454.7"/>
+<text class="nm" x="96" y="458.7">PTH</text>
+<text class="vl" x="96" y="472.7">9,5 kDa</text>
+<line class="tick" x1="70" x2="77" y1="401.5" y2="401.5"/>
+<path class="lead" d="M77 401.5 C84 401.5 84 425.6 92 425.6"/>
+<text class="nm" x="96" y="429.6">β2-microglobulina</text>
+<text class="vl" x="96" y="443.6">11,8 kDa</text>
+<line class="tick" x1="70" x2="77" y1="388.9" y2="388.9"/>
+<path class="lead" d="M77 388.9 C84 388.9 84 396.8 92 396.8"/>
+<text class="nm" x="96" y="400.8">Citochine</text>
+<text class="vl" x="96" y="414.8">IL-8 → IL-6: 8–26 kDa</text>
+<line class="tick" x1="70" x2="77" y1="378.4" y2="378.4"/>
+<path class="lead" d="M77 378.4 C84 378.4 84 368.0 92 368.0"/>
+<text class="nm" x="96" y="372.0">Mioglobina</text>
+<text class="vl" x="96" y="386.0">17 kDa</text>
+<line class="tick" x1="70" x2="77" y1="360.6" y2="360.6"/>
+<path class="lead" d="M77 360.6 C84 360.6 84 338.8 92 338.8"/>
+<text class="nm" x="96" y="342.8">Catene leggere κ</text>
+<text class="vl" x="96" y="356.8">22,5 kDa</text>
+<line class="tick" x1="70" x2="77" y1="316.6" y2="316.6"/>
+<path class="lead" d="M77 316.6 C84 316.6 84 309.0 92 309.0"/>
+<text class="nm" x="96" y="313.0">Catene leggere λ</text>
+<text class="vl" x="96" y="327.0">45 kDa</text>
+<line class="tick" x1="70" x2="77" y1="308.7" y2="308.7"/>
+<path class="lead" d="M77 308.7 C84 308.7 84 279.5 92 279.5"/>
+<text class="nm" x="96" y="283.5">TNF-α (trimero)</text>
+<text class="vl" x="96" y="297.5">~51 kDa: l’eccezione</text>
+<line class="tick" x1="70" x2="77" y1="291.9" y2="291.9"/>
+<path class="lead" d="M77 291.9 C84 291.9 84 249.1 92 249.1"/>
+<text class="nm" x="96" y="253.1">Albumina</text>
+<text class="vl" x="96" y="267.1">66,5 kDa</text>
+<line class="tick" x1="70" x2="77" y1="240.3" y2="240.3"/>
+<path class="lead" d="M77 240.3 C84 240.3 84 217.7 92 217.7"/>
+<text class="nm" x="96" y="221.7">IgG</text>
+<text class="vl" x="96" y="235.7">150 kDa</text>
+<line class="tick" x1="70" x2="77" y1="188.4" y2="188.4"/>
+<path class="lead" d="M77 188.4 C84 188.4 84 181.4 92 181.4"/>
+<text class="nm" x="96" y="185.4">Fibrinogeno</text>
+<text class="vl" x="96" y="199.4">340 kDa</text>
+<line class="tick" x1="70" x2="77" y1="126.7" y2="126.7"/>
+<path class="lead" d="M77 126.7 C84 126.7 84 119.7 92 119.7"/>
+<text class="nm" x="96" y="123.7">IgM</text>
+<text class="vl" x="96" y="137.7">~900 kDa</text>
+<line class="alb" x1="236" x2="398" y1="291.9" y2="291.9"/>
+<path class="arr" marker-end="url(#sc-ah)" d="M214 624.2 Q232 624.2 232 608.2 L232 268.1 Q232 249.1 214 249.1"/>
+<rect class="bs" x="243.5" y="602.0" width="13" height="248.0" rx="3"/>
+<rect class="bp" x="243.5" y="386.3" width="13" height="215.7" rx="3"/>
+<text class="bl" x="250" y="874" text-anchor="middle">Diff.</text>
+<rect class="bs" x="277.5" y="386.3" width="13" height="463.7" rx="3"/>
+<rect class="bp" x="277.5" y="342.3" width="13" height="44.0" rx="3"/>
+<text class="bl" x="284" y="874" text-anchor="middle">Conv.</text>
+<rect class="bs" x="311.5" y="353.9" width="13" height="496.1" rx="3"/>
+<rect class="bp" x="311.5" y="298.4" width="13" height="55.5" rx="3"/>
+<text class="bl" x="318" y="874" text-anchor="middle">HCO</text>
+<rect class="bd" x="345.5" y="298.4" width="13" height="303.6" rx="3"/>
+<text class="bl" x="352" y="874" text-anchor="middle">Ads.</text>
+<rect class="bs" x="379.5" y="120.0" width="13" height="730.0" rx="3"/>
+<text class="bl" x="386" y="874" text-anchor="middle">TPE</text>
+<rect class="bs" x="20" y="898" width="14" height="14" rx="3"/><text class="lg" x="40" y="909">rimuove bene</text>
+<rect class="bp" x="138" y="898" width="14" height="14" rx="3"/><text class="lg" x="158" y="909">rimuove poco</text>
+<rect class="bd" x="20" y="922" width="14" height="14" rx="3"/><text class="lg" x="40" y="933">per affinità chimica, non per taglia</text>
+<line class="alb" x1="20" x2="34" y1="953" y2="953"/><text class="lg" x="40" y="957">albumina: più un filtro le si avvicina, più ne perde</text>
+<text class="lg" x="20" y="988">Diff. diffusione · Conv. convezione, filtro ad alto flusso</text>
+<text class="lg" x="20" y="1005">HCO alto cut-off · TPE plasmaferesi</text>
+<text class="lg" x="20" y="1022">Ads. adsorbimento (CytoSorb, oXiris, polimixina B)</text>
+<text class="lg" x="20" y="1056">Medie (Rosner 2021): piccole-medie 0,5–15,</text>
+<text class="lg" x="20" y="1073">medie-medie 15–25, grandi-medie 25–58 kDa.</text>
+<text class="lg" x="20" y="1090">Pesi arrotondati. I limiti delle tecniche sono</text>
+<text class="lg" x="20" y="1107">indicativi e dipendono dalla membrana.</text>
+</svg>
+</div></section>
+<section id="v-farmaci" hidden><div class="wrap farm">
+<h2>Farmaci e tossici: quando la dialisi li toglie</h2>
+<p class="lead mut small">Parte 1: le intossicazioni. La parte 2 (antibiotici, antifungini e altri farmaci in CKRT) arriva dopo.</p>
+
+<h3>Le quattro domande</h3>
+<ol>
+<li><b>È abbastanza piccolo?</b> Quasi sempre sì: l’HD con filtri ad alto flusso fa passare fino a circa 10 kDa, la CKRT fino a 15–25 kDa, e quasi tutti i farmaci stanno sotto i 2 kDa.</li>
+<li><b>È poco legato alle proteine?</b> Serve un legame sotto l’80%. Il legame si può saturare: in overdose la frazione libera sale.</li>
+<li><b>Sta nel sangue?</b> Volume di distribuzione sotto 1–2 L/kg. La dialisi pulisce solo il plasma: se il tossico è nei tessuti, ne toglie poco.</li>
+<li><b>La dialisi aggiunge molto?</b> La clearance dell’organismo deve essere bassa (sotto circa 200 mL/min). Se fegato o rene lo eliminano già bene, la dialisi conta poco.</li>
+</ol>
+
+<h3>La mappa da ricordare</h3>
+<svg class="fm" viewBox="0 0 400 456" width="100%" role="img" xmlns="http://www.w3.org/2000/svg" aria-labelledby="fm-t fm-d" style="max-width:400px;display:block;margin:0 auto">
+<title id="fm-t">Volume di distribuzione e legame proteico dei principali tossici</title>
+<desc id="fm-d">Grafico con il volume di distribuzione in scala logaritmica sull'asse orizzontale e il legame proteico in percentuale su quello verticale. In basso a sinistra, sotto l'80% di legame e sotto circa 1,5 litri per chilo, la zona in cui la dialisi toglie bene: metanolo, glicole etilenico, litio, teofillina, paracetamolo, salicilato in overdose. Fuori dalla zona colchicina e amitriptilina.</desc>
+<defs><marker id="fm-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--red,#c8102e)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect class="zone" x="56" y="94.8" width="157.6" height="235.2"/>
+<line class="grid" x1="56" x2="388" y1="330.0" y2="330.0"/>
+<text class="ax" x="50" y="334.0" text-anchor="end">0%</text>
+<line class="grid" x1="56" x2="388" y1="271.2" y2="271.2"/>
+<text class="ax" x="50" y="275.2" text-anchor="end">20%</text>
+<line class="grid" x1="56" x2="388" y1="212.4" y2="212.4"/>
+<text class="ax" x="50" y="216.4" text-anchor="end">40%</text>
+<line class="grid" x1="56" x2="388" y1="153.6" y2="153.6"/>
+<text class="ax" x="50" y="157.6" text-anchor="end">60%</text>
+<line class="grid" x1="56" x2="388" y1="94.8" y2="94.8"/>
+<text class="ax" x="50" y="98.8" text-anchor="end">80%</text>
+<line class="grid" x1="56" x2="388" y1="36.0" y2="36.0"/>
+<text class="ax" x="50" y="40.0" text-anchor="end">100%</text>
+<line class="grid" x1="56.0" x2="56.0" y1="36" y2="330"/>
+<text class="ax" x="56.0" y="346" text-anchor="middle">0,1</text>
+<line class="grid" x1="119.9" x2="119.9" y1="36" y2="330"/>
+<text class="ax" x="119.9" y="346" text-anchor="middle">0,3</text>
+<line class="grid" x1="190.0" x2="190.0" y1="36" y2="330"/>
+<text class="ax" x="190.0" y="346" text-anchor="middle">1</text>
+<line class="grid" x1="254.0" x2="254.0" y1="36" y2="330"/>
+<text class="ax" x="254.0" y="346" text-anchor="middle">3</text>
+<line class="grid" x1="324.1" x2="324.1" y1="36" y2="330"/>
+<text class="ax" x="324.1" y="346" text-anchor="middle">10</text>
+<line class="grid" x1="388.0" x2="388.0" y1="36" y2="330"/>
+<text class="ax" x="388.0" y="346" text-anchor="middle">30</text>
+<line class="axl" x1="56" x2="388" y1="330" y2="330"/><line class="axl" x1="56" x2="56" y1="36" y2="330"/>
+<text class="at" x="56" y="22">Legame proteico</text>
+<text class="at" x="222.0" y="366" text-anchor="middle">Volume di distribuzione (L/kg, scala logaritmica)</text>
+<line class="lim" x1="56" x2="213.6" y1="94.8" y2="94.8"/>
+<line class="lim" x1="213.6" x2="213.6" y1="94.8" y2="330"/>
+<circle cx="79.6" cy="65.4" r="4" fill="none" stroke="var(--blu,#1d5fa8)" stroke-width="1.5"/>
+<circle class="ok" cx="79.6" cy="241.8" r="5"/>
+<path class="sat" marker-end="url(#fm-ah)" d="M79.6 72.4 L79.6 232.8"/>
+<text class="nm" x="88.6" y="53.4">Salicilato</text>
+<text class="nt" x="88.6" y="66.4">~90% a dosi terapeutiche</text>
+<text class="nm" x="88.6" y="245.8" text-anchor="start">~30% in overdose</text>
+<text class="satt" x="88.6" y="128.2">legame saturabile</text>
+<circle class="ok" cx="96.3" cy="80.1" r="5"/>
+<text class="nm" x="105.3" y="92.1" text-anchor="start">Valproato</text>
+<text class="nt" x="105.3" y="105.1" text-anchor="start">legame 80–90%</text>
+<circle class="ok" cx="149.7" cy="165.4" r="5"/>
+<text class="nm" x="158.7" y="169.4" text-anchor="start">Teofillina</text>
+<circle class="ok" cx="183.9" cy="271.2" r="5"/>
+<text class="nm" x="174.9" y="275.2" text-anchor="end">Paracetamolo</text>
+<circle class="ok" cx="160.3" cy="330.0" r="5"/>
+<text class="nm" x="64" y="294.0">Metanolo, glicole</text>
+<text class="nm" x="64" y="308.0">etilenico e litio</text>
+<line class="okr" x1="190.0" x2="283.7" y1="318.2" y2="318.2"/>
+<text class="nm" x="291.7" y="322.2" text-anchor="start">Metformina</text>
+<line class="nor" x1="283.7" x2="311.1" y1="212.4" y2="212.4"/>
+<text class="nm" x="297.2" y="190.4" text-anchor="middle">Colchicina</text>
+<text class="nt" x="297.2" y="203.4" text-anchor="middle">Vd 5–8</text>
+<circle class="no" cx="361.4" cy="50.7" r="5"/>
+<text class="nm" x="352.4" y="54.7" text-anchor="end">Amitriptilina</text>
+<text class="nt" x="352.4" y="67.7" text-anchor="end">Vd 19 · legame 95%</text>
+<rect class="zone" x="54" y="384" width="12" height="12" stroke="var(--blu,#1d5fa8)" stroke-width="1" stroke-dasharray="3 2"/><text class="nt" x="72" y="394">zona in cui la dialisi toglie bene: legame &lt; 80%, Vd &lt; 1–2 L/kg</text>
+<circle class="ok" cx="60" cy="410" r="5"/><text class="nt" x="72" y="414">la depurazione può servire nei casi gravi</text>
+<circle class="no" cx="60" cy="430" r="5"/><text class="nt" x="72" y="434">non serve: non sta nel plasma o è troppo legato</text>
+</svg>
+
+<h3>Quando la depurazione può servire (casi gravi)</h3>
+<div class="tw"><table>
+<thead><tr><th scope="col">Tossico</th><th scope="col">Modalità</th><th scope="col">Da ricordare</th></tr></thead>
+<tbody>
+<tr><th scope="row">Litio</th><td class="mod">HD &gt; CKRT</td><td>Li &gt; 4,0 mEq/L con funzione renale ridotta, oppure coma, convulsioni o aritmie gravi; suggerita sopra 5,0. Dopo l’HD valuta la CKRT per il rebound.</td></tr>
+<tr><th scope="row">Salicilati</th><td class="mod">HD &gt; HP &gt; CKRT</td><td>Gravità: salicilatemia &gt; 7,2 mmol/L (100 mg/dL).</td></tr>
+<tr><th scope="row">Metanolo</th><td class="mod">HD &gt; CKRT</td><td>Acidemia, convulsioni, deficit visivi, oppure metanolo &gt; 700 mg/L in corso di fomepizolo. Continua l’acido folico.</td></tr>
+<tr><th scope="row">Glicole etilenico</th><td class="mod">HD &gt; CKRT</td><td>Adegua fomepizolo o etanolo durante la seduta.</td></tr>
+<tr><th scope="row">Metformina</th><td class="mod">HD &gt; CKRT</td><td>Acidemia grave o lattato &gt; 20 mmol/L; anche più in basso se c’è insufficienza d’organo.</td></tr>
+<tr><th scope="row">Valproato</th><td class="mod">HD &gt; CKRT o HP</td><td>Rischio alto sopra 400 mg/kg ingeriti; il legame si satura.</td></tr>
+<tr><th scope="row">Teofillina</th><td class="mod">HD &gt; HP &gt; CKRT</td><td></td></tr>
+<tr><th scope="row">Carbamazepina</th><td class="mod">HD &gt; CKRT o HP</td><td>Il coma segnala gravità.</td></tr>
+<tr><th scope="row">Paracetamolo</th><td class="mod">HD &gt; CKRT</td><td>Solo casi estremi; N-acetilcisteina almeno raddoppiata durante l’HD.</td></tr>
+<tr><th scope="row">Fenitoina</th><td class="mod">HD &gt; HP</td><td></td></tr>
+<tr><th scope="row">Barbiturici a lunga durata</th><td class="mod">HD &gt; HP o CKRT</td><td></td></tr>
+<tr><th scope="row">Tallio</th><td class="mod">HD &gt; HP o CKRT</td><td></td></tr>
+<tr><th scope="row">Baclofen, gabapentin, pregabalin, isoniazide, atenololo, sotalolo</th><td class="mod">HD</td><td></td></tr>
+</tbody></table></div>
+<p class="small mut">HD intermittente; HP emoperfusione. Il segno &gt; indica l’ordine di preferenza. Soglie da controllare sulle raccomandazioni EXTRIP prima dell’uso clinico.</p>
+
+<h3>Quando non serve</h3>
+<ul>
+<li><b>Antidepressivi triciclici</b> <span class="mut">· Vd ~19 L/kg e legame 95%</span></li>
+<li><b>Calcio-antagonisti</b> <span class="mut">· molto legati, stanno nei tessuti</span></li>
+<li><b>Clorochina, idrossiclorochina, chinino</b> <span class="mut">· stanno nei tessuti</span></li>
+<li><b>Colchicina</b> <span class="mut">· Vd 5–8 L/kg</span></li>
+<li><b>Metotrexato</b> <span class="mut">· salvo rare eccezioni precoci</span></li>
+</ul>
+
+<div class="box">
+<p><b>Tre regole pratiche</b></p>
+<ul>
+<li>L’HD intermittente è la prima scelta perché è la più efficiente. La CKRT si usa se l’HD non è disponibile o il paziente non la tollera, e riduce il rebound dai tessuti.</li>
+<li>La dialisi toglie anche gli antidoti: N-acetilcisteina almeno raddoppiata durante l’HD; fomepizolo ed etanolo da aggiustare; acido folico da continuare.</li>
+<li>Prima di tutto: idratazione e funzione renale. Per litio e metformina il rene è la via di uscita principale.</li>
+</ul>
+</div>
+
+<div class="box">
+<p><b>E il filtro? Anticipo della parte 2</b></p>
+<p>Per i farmaci il filtro conta poco: sono quasi tutti molto più piccoli del cut-off. Contano tre numeri:</p>
+<p class="fx">clearance CKRT ≈ effluente × frazione libera × fattore di diluizione</p>
+<p class="small">La frazione libera (1 − legame proteico) approssima il coefficiente di sieving. Le eccezioni: le membrane in poliacrilonitrile (AN69) possono adsorbire alcuni farmaci (amikacina, levofloxacina, echinocandine), ma si saturano; un filtro vecchio toglie meno.</p>
+</div>
+
+<p class="fonti">Fonti: King JD et al., CJASN 2019 (tabelle 1 e 2); Ghannoum M, Roberts DM, CJASN 2023 (tabella 3); Decker BS et al., EXTRIP litio, CJASN 2015; Ghannoum M et al., Adv Chronic Kidney Dis 2011; Int J Nephrol 2016, 3047329 (salicilato, valproato); revisioni sul dosaggio in CKRT (Frontiers in Pharmacology 2020; tabelle PMC6658763 e PMC9467945).</p>
+</div></section>
+</main>
+
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg" aria-labelledby="dlgT"></dialog>
+<input type="file" id="file" accept=".json,application/json" aria-label="File dei progressi" hidden>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

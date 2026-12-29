@@ -1,0 +1,6 @@
+# I progressi personali non vanno mai nella repo.
+progressi*.json
+# Mazzi da tenere solo sul telefono.
+privato*.json
+*.zip
+.DS_Store

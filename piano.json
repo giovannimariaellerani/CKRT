@@ -1,0 +1,299 @@
+{
+ "lezioni": [
+  {
+   "id": "2026-12-11",
+   "data": "2026-12-11",
+   "giorno": "ven 11/12",
+   "ore": "14:30-18:30",
+   "titolo": "Introduzione alla depurazione extracorporea e al danno renale acuto",
+   "mazzi": [
+    "b1"
+   ],
+   "domanda": "Quale velocità di UF considerano sicura in HD intermittente? Nella slide ~32 del PPT il valore era ambiguo (10 o 13 mL/kg/h).",
+   "nota": "Data dedotta: nella riga incollata mancava."
+  },
+  {
+   "id": "2026-12-12",
+   "data": "2026-12-12",
+   "giorno": "sab 12/12",
+   "ore": "08:30-13:30",
+   "titolo": "Il danno renale acuto, lezione preliminare di inquadramento",
+   "mazzi": [
+    "b1"
+   ],
+   "domanda": "Nel centro si usa già la stadiazione a tre assi (C, U, B) della bozza KDIGO 2026 o ancora KDIGO 2012?"
+  },
+  {
+   "id": "2026-12-18",
+   "data": "2026-12-18",
+   "giorno": "ven 18/12",
+   "ore": "08:30-18:30",
+   "titolo": "Mattina: KDIGO, diagnosi, rischio, gestione iniziale · Pomeriggio: dall'indicazione alla KRT",
+   "mazzi": [
+    "b1",
+    "b3",
+    "l1812",
+    "l1812b"
+   ],
+   "domanda": "Nella strategia differita quali soglie (potassio, pH, bilancio, giorni di oliguria) usa il centro per iniziare? Si usa il furosemide stress test?"
+  },
+  {
+   "id": "2026-12-19",
+   "data": "2026-12-19",
+   "giorno": "sab 19/12",
+   "ore": "08:30-13:30",
+   "titolo": "Principi di depurazione extracorporea I",
+   "mazzi": [
+    "b2",
+    "n1211",
+    "scala",
+    "l1912",
+    "l1912b"
+   ],
+   "domanda": "Come si calcola la frazione di filtrazione quando c'è un PBP, e che limite usa il centro?",
+   "nota": "contenuto reale: prescrizione su misura, sodio, citrato"
+  },
+  {
+   "id": "2027-01-08",
+   "data": "2027-01-08",
+   "giorno": "ven 8/1",
+   "ore": "08:30-18:30",
+   "titolo": "Le CKRT: nomenclatura, definizione operativa, parametri e struttura della prescrizione, esempi, casi simulati",
+   "mazzi": [
+    "b4",
+    "b5"
+   ]
+  },
+  {
+   "id": "2027-01-09",
+   "data": "2027-01-09",
+   "giorno": "sab 9/1",
+   "ore": "08:30-13:30",
+   "titolo": "Patient safety nella pratica nefrologica, focus sulla depurazione extracorporea: da reattivo a proattivo",
+   "mazzi": [
+    "sic"
+   ],
+   "domanda": "Quali indicatori di qualità (fermo, erogato/prescritto, durata del filtro) misura il centro, e come?"
+  },
+  {
+   "id": "2027-01-15",
+   "data": "2027-01-15",
+   "giorno": "ven 15/1",
+   "ore": "08:30-18:30",
+   "titolo": "CKRT in citrato: teoria, prescrizione, complicanze",
+   "mazzi": [
+    "b7",
+    "l1912",
+    "l1912b"
+   ],
+   "domanda": "Compenso del calcio: cloruro o gluconato? Con quali step si modula dopo il 100% iniziale?"
+  },
+  {
+   "id": "2027-01-16",
+   "data": "2027-01-16",
+   "giorno": "sab 16/1",
+   "ore": "08:30-13:30",
+   "titolo": "Esempi prescrittivi e casi clinici interattivi, anche proposti dai discenti",
+   "mazzi": [
+    "b5",
+    "b7",
+    "l1912b"
+   ]
+  },
+  {
+   "id": "2027-01-29",
+   "data": "2027-01-29",
+   "giorno": "ven 29/1",
+   "ore": "08:30-18:30",
+   "titolo": "Mattina: l'anticoagulazione nelle CKRT · Pomeriggio: gli anticoagulanti in AKI",
+   "mazzi": [
+    "b6"
+   ],
+   "domanda": "Quando il centro associa eparina al citrato? Quali soglie di piastrine e INR fanno evitare l'eparina?"
+  },
+  {
+   "id": "2027-01-30",
+   "data": "2027-01-30",
+   "giorno": "sab 30/1",
+   "ore": "08:30-13:30",
+   "titolo": "Richiami di farmacologia: Vd, legame proteico, rimozione extracorporea e problemi clinici",
+   "mazzi": [
+    "b8",
+    "tox"
+   ]
+  },
+  {
+   "id": "2027-02-05",
+   "data": "2027-02-05",
+   "giorno": "ven 5/2",
+   "ore": "08:30-18:30",
+   "titolo": "Indicazioni alla KRT: dalle linee guida e dalla letteratura alla real practice",
+   "mazzi": [
+    "b3",
+    "b10"
+   ],
+   "domanda": "Quali criteri di sospensione usa il centro? Come si confrontano con il PP 5.9.3 e con il rapporto diuresi/diuretico della tua tesi?"
+  },
+  {
+   "id": "2027-02-06",
+   "data": "2027-02-06",
+   "giorno": "sab 6/2",
+   "ore": "08:30-13:30",
+   "titolo": "Indicazioni agli assorbimenti",
+   "mazzi": [
+    "b10",
+    "l1211"
+   ],
+   "domanda": "Per quali indicazioni il centro usa l'emoadsorbimento, con quali dati, e come gestisce gli antibiotici?"
+  },
+  {
+   "id": "2027-02-19",
+   "data": "2027-02-19",
+   "data2": "2027-02-20",
+   "giorno": "ven 19 e sab 20/2",
+   "ore": "",
+   "titolo": "Baxter/Vantive",
+   "mazzi": [
+    "b9",
+    "rep"
+   ]
+  },
+  {
+   "id": "2027-03-05",
+   "data": "2027-03-05",
+   "data2": "2027-03-06",
+   "giorno": "ven 5 e sab 6/3",
+   "ore": "",
+   "titolo": "Fresenius",
+   "mazzi": [
+    "b9"
+   ],
+   "domanda": "Che cosa cambia rispetto al Prismax nel citrato, nel calcio e nel bilancio?"
+  },
+  {
+   "id": "2027-03-19",
+   "data": "2027-03-19",
+   "data2": "2027-03-20",
+   "giorno": "ven 19 e sab 20/3",
+   "ore": "",
+   "titolo": "B. Braun",
+   "mazzi": [
+    "b9"
+   ],
+   "domanda": "Che cosa cambia rispetto al Prismax nel citrato, nel calcio e nel bilancio?"
+  }
+ ],
+ "essenziali": [
+  "b1-02",
+  "b1-04",
+  "b1-12",
+  "b1-13",
+  "b1-14",
+  "b1-17",
+  "b3-01",
+  "b3-02",
+  "b3-04",
+  "b3-05",
+  "b3-11",
+  "b3-12",
+  "b2-01",
+  "b2-02",
+  "b2-07",
+  "b2-10",
+  "b2-13",
+  "b2-16",
+  "b2-17",
+  "b2-20",
+  "scala-01",
+  "scala-02",
+  "n1211-01",
+  "n1211-06",
+  "n1211-10",
+  "n1211-12",
+  "l1812-01",
+  "l1812-03",
+  "l1812-07",
+  "l1812-08",
+  "l1812-10",
+  "l1812-14",
+  "l1812b-01",
+  "l1812b-02",
+  "l1812b-05",
+  "l1812b-06",
+  "l1812b-09",
+  "sac-01",
+  "sac-02",
+  "sac-03",
+  "sac-07",
+  "sac-09",
+  "l1912-01",
+  "l1912-01b",
+  "l1912-04",
+  "l1912-06",
+  "l1912-07",
+  "l1912-08",
+  "l1912-08b",
+  "b4-01",
+  "b4-03",
+  "b4-06",
+  "b4-07",
+  "b4-15",
+  "b5-01",
+  "b5-02",
+  "b5-03",
+  "b5-08",
+  "b5-09",
+  "b5-12",
+  "b5-14",
+  "sic-01",
+  "sic-02",
+  "sic-07",
+  "sic-08",
+  "b7-01",
+  "b7-02",
+  "b7-03",
+  "b7-05",
+  "b7-06",
+  "b7-07",
+  "b7-09",
+  "b7-11",
+  "l1912b-01",
+  "l1912b-02",
+  "l1912b-09",
+  "l1912b-12",
+  "l1912b-17",
+  "b6-01",
+  "b6-04",
+  "b6-06",
+  "b6-07",
+  "b6-12",
+  "b8-01",
+  "b8-04",
+  "b8-05",
+  "b8-06",
+  "b8-08",
+  "tox-01",
+  "tox-04",
+  "tox-05",
+  "b10-01",
+  "b10-02",
+  "b10-04",
+  "b10-09",
+  "b10-11",
+  "b10-13",
+  "b10-13b",
+  "l1211-01",
+  "l1211-05",
+  "l1211-07",
+  "b9-01",
+  "b9-02",
+  "b9-03",
+  "b9-04",
+  "b9-06",
+  "b9-07",
+  "rep-02",
+  "rep-03",
+  "rep-04",
+  "rep-11"
+ ]
+}
